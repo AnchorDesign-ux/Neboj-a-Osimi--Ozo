@@ -79,8 +79,239 @@ body {
     outline: none;
 }
 
+
 @media (max-width: 600px) {
     .naslovna {
         width: 100%;
+    }
+}
+
+/* =====================================
+   KNJIŽEVNI OPUS – NEBOJŠA OZIMIĆ OZA
+===================================== */
+
+.knjizevnost-page {
+    background: #171513;
+    color: #e8dfd0;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.knjizevnost-page .site-header {
+    min-height: 75px;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #211e1a;
+    border-bottom: 1px solid #80683f;
+}
+
+.knjizevnost-page .site-logo {
+    color: #d6b477;
+    text-decoration: none;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.knjizevnost-page .site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.knjizevnost-page .site-header nav a {
+    color: #c9bdab;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: color .25s ease;
+}
+
+.knjizevnost-page .site-header nav a:hover,
+.knjizevnost-page .site-header nav a.active {
+    color: #d6b477;
+}
+
+.knjizevnost-page .literary-hero {
+    text-align: center;
+    padding: 100px 20px 85px;
+    background: linear-gradient(135deg, #29231d, #171513 70%);
+}
+
+.knjizevnost-page .eyebrow {
+    color: #b99a64;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.knjizevnost-page .literary-hero h1 {
+    color: #e0c18b;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.knjizevnost-page .literary-intro {
+    color: #c9bdab;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.knjizevnost-page .gold-line {
+    width: 90px;
+    height: 1px;
+    background: #b99a64;
+    margin: 35px auto 0;
+}
+
+.knjizevnost-page .literary-section {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 65px 30px;
+    border-bottom: 1px solid rgba(185,154,100,.2);
+}
+
+.knjizevnost-page .section-heading {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.knjizevnost-page .section-heading > span {
+    color: #b99a64;
+    font-size: 35px;
+    opacity: .8;
+}
+
+.knjizevnost-page .section-heading h2 {
+    color: #e0c18b;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.knjizevnost-page .section-heading p {
+    color: #a99c8b;
+    font-size: 15px;
+}
+
+.knjizevnost-page .book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.knjizevnost-page .book-card {
+    text-align: center;
+    padding: 20px;
+    background: #211e1a;
+    border: 1px solid rgba(185,154,100,.2);
+    transition: transform .3s ease, border-color .3s ease;
+}
+
+.knjizevnost-page .book-card:hover {
+    transform: translateY(-6px);
+    border-color: #b99a64;
+}
+
+.knjizevnost-page .book-card img,
+.knjizevnost-page .book-placeholder {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    background: #29231d;
+}
+
+.knjizevnost-page .book-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d6b477;
+    font-size: 23px;
+    letter-spacing: 2px;
+    border: 1px solid #80683f;
+}
+
+.knjizevnost-page .book-card h3 {
+    color: #e0c18b;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.knjizevnost-page .book-card p {
+    color: #a99c8b;
+    font-size: 14px;
+}
+
+.knjizevnost-page .drama-list {
+    border-top: 1px solid rgba(185,154,100,.3);
+}
+
+.knjizevnost-page .drama-list p {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 19px 5px;
+    color: #d5c9b8;
+    border-bottom: 1px solid rgba(185,154,100,.2);
+    font-size: 17px;
+}
+
+.knjizevnost-page .drama-list span {
+    color: #b99a64;
+}
+
+.knjizevnost-page .site-footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #211e1a;
+}
+
+.knjizevnost-page .site-footer p {
+    color: #d6b477;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.knjizevnost-page .site-footer a {
+    color: #b9ad9c;
+    text-decoration: none;
+}
+
+.knjizevnost-page .site-footer a:hover {
+    color: #d6b477;
+}
+
+@media (max-width: 700px) {
+    .knjizevnost-page .site-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .knjizevnost-page .site-header nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .knjizevnost-page .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .knjizevnost-page .literary-section {
+        padding: 45px 20px;
+    }
+
+    .knjizevnost-page .literary-hero {
+        padding: 70px 20px;
+    }
+
+    .knjizevnost-page .drama-list p {
+        font-size: 15px;
     }
 }
