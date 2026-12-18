@@ -1,276 +1,86 @@
-
-:root {
-    --gold: #c4a36a;
-    --cream: #f1e9dc;
-    --dark: #211d1a;
-}
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
+html,
 body {
-    font-family: Georgia, "Times New Roman", serif;
-    background: var(--dark);
-    color: var(--cream);
-}
-
-/* GLAVNA NASLOVNA */
-
-.hero {
-    position: relative;
-    min-height: 100vh;
-    min-height: 100svh;
-    overflow: hidden;
-    isolation: isolate;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    padding: 45px 5% 35px;
-    background: var(--dark);
-}
-
-/* FOTOGRAFIJE */
-
-.hero-images {
-    position: absolute;
-    inset: 0;
-    z-index: -2;
-}
-
-.hero-images::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(
-            180deg,
-            rgba(20,17,15,.82) 0%,
-            rgba(20,17,15,.25) 38%,
-            rgba(20,17,15,.30) 65%,
-            rgba(20,17,15,.88) 100%
-        );
-    z-index: 3;
-}
-
-.hero-image {
-    position: absolute;
-    overflow: hidden;
-}
-
-.hero-image img {
     width: 100%;
-    height: 100%;
+    min-height: 100%;
+    background: #171513;
+}
+
+.naslovna {
+    position: relative;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    line-height: 0;
+}
+
+.naslovna-slika {
     display: block;
+    width: 100%;
+    height: auto;
 }
 
-/* ISTORIJSKA POZADINA */
-
-.hero-image-history {
+.navigacija {
+    position: absolute;
     inset: 0;
-    z-index: 1;
+    pointer-events: none;
 }
 
-.hero-image-history img {
-    object-fit: cover;
-    object-position: center;
+.zona {
+    position: absolute;
+    display: block;
+    pointer-events: auto;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: background 0.25s ease, border-color 0.25s ease,
+                box-shadow 0.25s ease;
 }
 
-/* PORTRET LEVO */
+/* Pozicije dugmadi – početne vrednosti */
 
-.hero-image-author {
-    left: 0;
-    bottom: 0;
-    width: 38%;
-    height: 82%;
-    z-index: 2;
-    overflow: visible;
+.zona-1 {
+    left: 10%;
+    top: 35%;
+    width: 18%;
+    height: 7%;
 }
 
-.hero-image-author img {
-    object-fit: contain;
-    object-position: left bottom;
-    filter: sepia(.22) contrast(1.08);
-    -webkit-mask-image: linear-gradient(
-        90deg,
-        black 65%,
-        transparent 100%
-    );
-    mask-image: linear-gradient(
-        90deg,
-        black 65%,
-        transparent 100%
-    );
+.zona-2 {
+    left: 30%;
+    top: 35%;
+    width: 18%;
+    height: 7%;
 }
 
-/* KNJIGA DESNO */
-
-.hero-image-book {
-    right: 0;
-    bottom: 0;
-    width: 30%;
-    height: 65%;
-    z-index: 2;
+.zona-3 {
+    left: 50%;
+    top: 35%;
+    width: 18%;
+    height: 7%;
 }
 
-.hero-image-book img {
-    object-fit: contain;
-    object-position: right bottom;
-    filter: sepia(.15) contrast(1.05);
+.zona-4 {
+    left: 70%;
+    top: 35%;
+    width: 20%;
+    height: 7%;
 }
 
-/* NASLOV */
-
-.hero-heading {
-    position: relative;
-    z-index: 5;
-    width: 100%;
-    text-align: center;
-    padding-top: 15px;
+.zona:hover,
+.zona:focus-visible {
+    background: rgba(218, 180, 105, 0.16);
+    border-color: rgba(218, 180, 105, 0.8);
+    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
+    outline: none;
 }
 
-.hero-eyebrow {
-    color: var(--gold);
-    font-size: 12px;
-    letter-spacing: 5px;
-    margin-bottom: 14px;
-}
-
-.hero-heading h1 {
-    color: var(--cream);
-    font-size: clamp(38px, 6vw, 76px);
-    line-height: 1.1;
-    font-weight: 400;
-    text-shadow: 2px 3px 12px #000;
-}
-
-.hero-subtitle {
-    color: var(--gold);
-    font-size: clamp(15px, 2vw, 21px);
-    letter-spacing: 2px;
-    margin-top: 12px;
-}
-
-/* NAVIGACIJA */
-
-.hero-navigation {
-    position: relative;
-    z-index: 6;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 14px;
-    width: 100%;
-    margin-top: 30px;
-}
-
-.hero-navigation a {
-    min-width: 175px;
-    padding: 13px 20px;
-    text-align: center;
-    color: var(--cream);
-    border: 1px solid var(--gold);
-    background: rgba(30,25,21,.72);
-    font-size: 12px;
-    letter-spacing: 1.5px;
-    transition: .3s ease;
-}
-
-.hero-navigation a:hover {
-    color: var(--dark);
-    background: var(--gold);
-}
-
-/* MOTO I POTPIS */
-
-.hero-footer {
-    position: relative;
-    z-index: 5;
-    width: min(850px, 90%);
-    text-align: center;
-    margin-top: auto;
-    padding-top: 35px;
-}
-
-.hero-motto {
-    color: var(--cream);
-    font-size: clamp(15px, 2vw, 20px);
-    font-style: italic;
-    text-shadow: 2px 2px 8px #000;
-}
-
-.hero-signature {
-    color: var(--gold);
-    font-size: 19px;
-    letter-spacing: 2px;
-    margin-top: 17px;
-}
-
-/* MOBILNI PRIKAZ */
-
-@media (max-width: 700px) {
-
-    .hero {
-        min-height: 100svh;
-        padding: 30px 15px 25px;
-    }
-
-    .hero-heading {
-        padding-top: 20px;
-    }
-
-    .hero-eyebrow {
-        font-size: 9px;
-        letter-spacing: 2px;
-    }
-
-    .hero-heading h1 {
-        font-size: clamp(30px, 9vw, 46px);
-    }
-
-    .hero-subtitle {
-        font-size: 14px;
-    }
-
-    .hero-image-author {
-        width: 52%;
-        height: 65%;
-    }
-
-    .hero-image-book {
-        width: 36%;
-        height: 48%;
-    }
-
-    .hero-navigation {
-        gap: 9px;
-        margin-top: 25px;
-    }
-
-    .hero-navigation a {
-        min-width: 145px;
-        padding: 11px 9px;
-        font-size: 10px;
-    }
-
-    .hero-footer {
+@media (max-width: 600px) {
+    .naslovna {
         width: 100%;
-        padding-top: 25px;
-    }
-
-    .hero-motto {
-        font-size: 14px;
-    }
-
-    .hero-signature {
-        font-size: 16px;
     }
 }
