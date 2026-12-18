@@ -46,31 +46,30 @@ body {
 .zona-1 {
     left: 14%;
     top: calc(19% - 4mm);
-    width: 22%;
-    height: 7%;
+    width: 16.5%;
+    height: 5.25%;
 }
 
 .zona-2 {
-    left: 36%;
+    left: 30.5%;
     top: calc(19% - 4mm);
-    width: 22%;
-    height: 7%;
+    width: 16.5%;
+    height: 5.25%;
 }
 
 .zona-3 {
-    left: 58%;
+    left: 47%;
     top: calc(19% - 4mm);
-    width: 22%;
-    height: 7%;
+    width: 16.5%;
+    height: 5.25%;
 }
 
 .zona-4 {
-    left: 80%;
+    left: 63.5%;
     top: calc(19% - 4mm);
-    width: 22%;
-    height: 7%;
+    width: 16.5%;
+    height: 5.25%;
 }
-
 .zona:hover,
 .zona:focus-visible {
     background: rgba(218, 180, 105, 0.16);
