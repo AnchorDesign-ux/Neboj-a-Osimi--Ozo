@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nebojša Ozimić Ozo – književno stvaralaštvo, romani, poezija, istorijska istraživanja i muzejski rad.">
+    <meta name="theme-color" content="#302b29">
+    <title>Nebojša Ozimić Ozo | Pisac i istoričar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero" id="pocetna">
+    <div class="hero-background">
+        <img src="assets/naslovna.jpg" alt="Nebojša Ozimić Ozo">
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <nav class="navigation">
+        <a href="#pocetna" class="brand">NEBOJŠA OZIMIĆ <span>OZO</span></a>
+        <div class="nav-links">
+            <a href="#ozo">Ozo</a>
+            <a href="#miris">Miris bagrema</a>
+            <a href="#knjizevnost">Proza i poezija</a>
+            <a href="#istorija">Istorija</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <p class="eyebrow">KNJIŽEVNIK · ISTORIČAR · PUBLICISTA</p>
+        <h1>Nebojša<br>Ozimić <span>Ozo</span></h1>
+        <div class="gold-line"></div>
+        <p class="hero-subtitle">
+            Reči koje čuvaju vreme.<br>
+            Priče koje ostavljaju trag.
+        </p>
+        <a href="#ozo" class="hero-button">UPOZNAJTE AUTORA</a>
+    </div>
+
+    <div class="hero-bottom">
+        <span>NIŠ · SRBIJA</span>
+        <span>KNJIŽEVNOST I ISTORIJA</span>
+    </div>
+</header>
+
+<main>
+
+    <section class="content-section ozo-section" id="ozo">
+        <div class="section-background">
+            <img src="assets/bagrem.jpg" alt="">
+        </div>
+        <div class="section-overlay"></div>
+
+        <div class="section-content">
+            <p class="eyebrow">01 / AUTOR</p>
+            <h2>Ozo</h2>
+            <div class="gold-line"></div>
+            <p>
+                Nebojša Ozimić je književnik, pesnik, prozaista,
+                dramski pisac i istoričar iz Niša. Njegovo stvaralaštvo
+                obuhvata romane, poeziju, dramska dela i publicistiku.
+                U njegovom književnom svetu susreću se čovek,
+                vreme, sećanje i sudbina.
+            </p>
+            <a href="biografija.html" class="text-link">BIOGRAFIJA →</a>
+        </div>
+    </section>
+
+    <section class="content-section miris-section" id="miris">
+        <div class="section-background">
+            <img src="assets/miris-bagrema.jpg" alt="Roman Miris bagrema">
+        </div>
+        <div class="section-overlay"></div>
+
+        <div class="section-content">
+            <p class="eyebrow">02 / ROMAN</p>
+            <h2>Miris bagrema</h2>
+            <div class="gold-line"></div>
+            <p>
+                Novi roman Nebojše Ozimića.
+                Književna priča koja otvara prostor za susret
+                sa ljudskim sudbinama, sećanjima i vremenom.
+            </p>
+            <a href="miris-bagrema.html" class="text-link">O ROMANU →</a>
+        </div>
+    </section>
+
+    <section class="content-section literature-section" id="knjizevnost">
+        <div class="section-background">
+            <img src="assets/knjige.jpg" alt="Književno stvaralaštvo">
+        </div>
+        <div class="section-overlay"></div>
+
+        <div class="section-content">
+            <p class="eyebrow">03 / STVARALAŠTVO</p>
+            <h2>Proza i poezija</h2>
+            <div class="gold-line"></div>
+            <p>
+                Romani, zbirke poezije, drame i prozna ostvarenja.
+                Pregled književnog opusa, od prvih objavljenih
+                dela do najnovijih izdanja.
+            </p>
+            <a href="knjizevnost.html" class="text-link">KNJIŽEVNI OPUS →</a>
+        </div>
+    </section>
+
+    <section class="content-section history-section" id="istorija">
+        <div class="section-background">
+            <img src="assets/milanski-edikt.jpg" alt="Milanski edikt">
+        </div>
+        <div class="section-overlay"></div>
+
+        <div class="section-content">
+            <p class="eyebrow">04 / ISTRAŽIVANJE</p>
+            <h2>Istorija i muzejski rad</h2>
+            <div class="gold-line"></div>
+            <p>
+                Istorijska istraživanja, muzejska delatnost
+                i dokumentovanje prošlosti. Posebno mesto
+                zauzimaju istorija Niša, Milanski edikt
+                i istraživanje logora na Crvenom krstu.
+            </p>
+            <a href="istorija.html" class="text-link">ISTORIJSKI RAD →</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-brand">NEBOJŠA OZIMIĆ <span>OZO</span></div>
+    <p>Književnost · Istorija · Sećanje</p>
+    <p class="copyright">© 2026 Nebojša Ozimić Ozo. Sva prava zadržana.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
