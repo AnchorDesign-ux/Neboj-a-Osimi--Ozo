@@ -1,9 +1,8 @@
 
 :root {
-    --dark: #252321;
-    --gold: #b69a68;
+    --gold: #c4a36a;
     --cream: #f1e9dc;
-    --white: #ffffff;
+    --dark: #211d1a;
 }
 
 * {
@@ -14,19 +13,12 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 80px;
 }
 
 body {
     font-family: Georgia, "Times New Roman", serif;
     background: var(--dark);
     color: var(--cream);
-    line-height: 1.7;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
 }
 
 /* GLAVNA NASLOVNA */
@@ -35,224 +27,250 @@ a {
     position: relative;
     min-height: 100vh;
     min-height: 100svh;
+    overflow: hidden;
+    isolation: isolate;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    overflow: hidden;
-    background-color: var(--dark);
-    background-image:
-        linear-gradient(
-            90deg,
-            rgba(20,18,17,.78),
-            rgba(20,18,17,.18)
-        ),
-        url("assets/Ozimic-1.jpg");
-    background-position: center;
-    background-size: cover;
-}
-
-.navbar {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    padding: 28px 7%;
-    display: flex;
-    justify-content: flex-end;
-    z-index: 5;
-}
-
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px 32px;
-    list-style: none;
-}
-
-.nav-links a {
-    color: var(--cream);
-    font-size: 14px;
-    letter-spacing: 1px;
-    transition: color .3s ease;
-}
-
-.nav-links a:hover {
-    color: var(--gold);
-}
-
-.hero-content {
-    width: min(760px, 86%);
-    margin-left: 10%;
-    padding: 120px 0 70px;
-    animation: fadeIn 1.2s ease both;
-}
-
-.subtitle {
-    color: var(--gold);
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    font-size: 13px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    color: var(--white);
-    font-size: clamp(42px, 6vw, 76px);
-    line-height: 1.1;
-    font-weight: 400;
-    margin-bottom: 25px;
-}
-
-.hero-content > p:not(.subtitle) {
-    color: var(--cream);
-    font-size: clamp(17px, 2vw, 21px);
-    margin-bottom: 35px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 13px 27px;
-    border: 1px solid var(--gold);
-    color: var(--cream);
-    letter-spacing: 1.5px;
-    font-size: 12px;
-    text-transform: uppercase;
-    transition: background .3s ease, color .3s ease;
-}
-
-.btn:hover {
-    background: var(--gold);
-    color: var(--dark);
-}
-
-/* SADRŽAJNE CELINE */
-
-.content-section {
-    position: relative;
-    min-height: 570px;
-    display: flex;
     align-items: center;
-    padding: 90px 10%;
-    background-color: #302b29;
-    background-size: cover;
-    background-position: center;
-    isolation: isolate;
+    justify-content: space-between;
+    padding: 45px 5% 35px;
+    background: var(--dark);
 }
 
-.content-section::before {
+/* FOTOGRAFIJE */
+
+.hero-images {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+}
+
+.hero-images::after {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(
+    background:
+        linear-gradient(
+            180deg,
+            rgba(20,17,15,.82) 0%,
+            rgba(20,17,15,.25) 38%,
+            rgba(20,17,15,.30) 65%,
+            rgba(20,17,15,.88) 100%
+        );
+    z-index: 3;
+}
+
+.hero-image {
+    position: absolute;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* ISTORIJSKA POZADINA */
+
+.hero-image-history {
+    inset: 0;
+    z-index: 1;
+}
+
+.hero-image-history img {
+    object-fit: cover;
+    object-position: center;
+}
+
+/* PORTRET LEVO */
+
+.hero-image-author {
+    left: 0;
+    bottom: 0;
+    width: 38%;
+    height: 82%;
+    z-index: 2;
+    overflow: visible;
+}
+
+.hero-image-author img {
+    object-fit: contain;
+    object-position: left bottom;
+    filter: sepia(.22) contrast(1.08);
+    -webkit-mask-image: linear-gradient(
         90deg,
-        rgba(25,22,21,.92),
-        rgba(25,22,21,.65),
-        rgba(25,22,21,.25)
+        black 65%,
+        transparent 100%
     );
-    z-index: -1;
+    mask-image: linear-gradient(
+        90deg,
+        black 65%,
+        transparent 100%
+    );
 }
 
-.section-inner {
-    width: min(620px, 100%);
-    padding: 25px 0;
+/* KNJIGA DESNO */
+
+.hero-image-book {
+    right: 0;
+    bottom: 0;
+    width: 30%;
+    height: 65%;
+    z-index: 2;
 }
 
-.section-inner h2 {
-    color: var(--gold);
-    font-size: clamp(34px, 5vw, 54px);
-    font-weight: 400;
-    margin-bottom: 25px;
+.hero-image-book img {
+    object-fit: contain;
+    object-position: right bottom;
+    filter: sepia(.15) contrast(1.05);
 }
 
-.section-inner p {
-    color: var(--cream);
-    font-size: 18px;
-    margin-bottom: 20px;
-}
+/* NASLOV */
 
-.section-inner .btn {
-    margin-top: 18px;
-}
-
-/* DONJI DEO */
-
-footer {
-    background: #191716;
-    padding: 45px 20px;
+.hero-heading {
+    position: relative;
+    z-index: 5;
+    width: 100%;
     text-align: center;
+    padding-top: 15px;
 }
 
-footer p {
-    margin: 7px 0;
-    font-size: 14px;
-    color: #c5b9a8;
-}
-
-footer p:first-child {
+.hero-eyebrow {
     color: var(--gold);
-    font-size: 21px;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 14px;
+}
+
+.hero-heading h1 {
+    color: var(--cream);
+    font-size: clamp(38px, 6vw, 76px);
+    line-height: 1.1;
+    font-weight: 400;
+    text-shadow: 2px 3px 12px #000;
+}
+
+.hero-subtitle {
+    color: var(--gold);
+    font-size: clamp(15px, 2vw, 21px);
     letter-spacing: 2px;
+    margin-top: 12px;
 }
 
-/* ANIMACIJA */
+/* NAVIGACIJA */
 
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.hero-navigation {
+    position: relative;
+    z-index: 6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    width: 100%;
+    margin-top: 30px;
 }
 
-/* PRISTUPACNOST */
-
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-    }
+.hero-navigation a {
+    min-width: 175px;
+    padding: 13px 20px;
+    text-align: center;
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    background: rgba(30,25,21,.72);
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    transition: .3s ease;
 }
 
-/* MOBILNI UREĐAJI */
+.hero-navigation a:hover {
+    color: var(--dark);
+    background: var(--gold);
+}
+
+/* MOTO I POTPIS */
+
+.hero-footer {
+    position: relative;
+    z-index: 5;
+    width: min(850px, 90%);
+    text-align: center;
+    margin-top: auto;
+    padding-top: 35px;
+}
+
+.hero-motto {
+    color: var(--cream);
+    font-size: clamp(15px, 2vw, 20px);
+    font-style: italic;
+    text-shadow: 2px 2px 8px #000;
+}
+
+.hero-signature {
+    color: var(--gold);
+    font-size: 19px;
+    letter-spacing: 2px;
+    margin-top: 17px;
+}
+
+/* MOBILNI PRIKAZ */
 
 @media (max-width: 700px) {
-    .navbar {
-        justify-content: center;
-        padding: 20px 5%;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 12px 18px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
 
     .hero {
-        min-height: 85vh;
-        background-position: 58% center;
+        min-height: 100svh;
+        padding: 30px 15px 25px;
     }
 
-    .hero-content {
-        margin-left: 7%;
-        width: 86%;
-        padding-top: 130px;
+    .hero-heading {
+        padding-top: 20px;
     }
 
-    .content-section {
-        min-height: 500px;
-        padding: 75px 7%;
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
     }
 
-    .section-inner p {
+    .hero-heading h1 {
+        font-size: clamp(30px, 9vw, 46px);
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .hero-image-author {
+        width: 52%;
+        height: 65%;
+    }
+
+    .hero-image-book {
+        width: 36%;
+        height: 48%;
+    }
+
+    .hero-navigation {
+        gap: 9px;
+        margin-top: 25px;
+    }
+
+    .hero-navigation a {
+        min-width: 145px;
+        padding: 11px 9px;
+        font-size: 10px;
+    }
+
+    .hero-footer {
+        width: 100%;
+        padding-top: 25px;
+    }
+
+    .hero-motto {
+        font-size: 14px;
+    }
+
+    .hero-signature {
         font-size: 16px;
     }
 }
