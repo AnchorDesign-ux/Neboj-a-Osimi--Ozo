@@ -1,140 +1,261 @@
 
-<!DOCTYPE html>
-<html lang="sr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Nebojša Ozimić Ozo – književno stvaralaštvo, romani, poezija, istorijska istraživanja i muzejski rad.">
-    <meta name="theme-color" content="#302b29">
-    <title>Nebojša Ozimić Ozo | Pisac i istoričar</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+:root {
+    --dark: #252321;
+    --dark-soft: #302b29;
+    --gold: #b69a68;
+    --cream: #f1e9dc;
+    --white: #ffffff;
+    --burgundy: #542e35;
+}
 
-<body>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-<header class="hero" id="pocetna">
-    <div class="hero-background">
-        <img src="assets/naslovna.jpg" alt="Nebojša Ozimić Ozo">
-    </div>
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
 
-    <div class="hero-overlay"></div>
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--dark);
+    color: var(--cream);
+    line-height: 1.7;
+}
 
-    <nav class="navigation">
-        <a href="#pocetna" class="brand">NEBOJŠA OZIMIĆ <span>OZO</span></a>
-        <div class="nav-links">
-            <a href="#ozo">Ozo</a>
-            <a href="#miris">Miris bagrema</a>
-            <a href="#knjizevnost">Proza i poezija</a>
-            <a href="#istorija">Istorija</a>
-        </div>
-    </nav>
+a {
+    color: inherit;
+    text-decoration: none;
+}
 
-    <div class="hero-content">
-        <p class="eyebrow">KNJIŽEVNIK · ISTORIČAR · PUBLICISTA</p>
-        <h1>Nebojša<br>Ozimić <span>Ozo</span></h1>
-        <div class="gold-line"></div>
-        <p class="hero-subtitle">
-            Reči koje čuvaju vreme.<br>
-            Priče koje ostavljaju trag.
-        </p>
-        <a href="#ozo" class="hero-button">UPOZNAJTE AUTORA</a>
-    </div>
+/* GLAVNA NASLOVNA */
 
-    <div class="hero-bottom">
-        <span>NIŠ · SRBIJA</span>
-        <span>KNJIŽEVNOST I ISTORIJA</span>
-    </div>
-</header>
+.hero {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    background-color: var(--dark);
+    background-image:
+        linear-gradient(90deg, rgba(20,18,17,.82), rgba(20,18,17,.25)),
+        url("assets/Ozimic-1.jpg");
+    background-position: center;
+    background-size: cover;
+}
 
-<main>
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 28px 7%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    z-index: 5;
+    background: linear-gradient(rgba(20,18,17,.45), transparent);
+}
 
-    <section class="content-section ozo-section" id="ozo">
-        <div class="section-background">
-            <img src="assets/bagrem.jpg" alt="">
-        </div>
-        <div class="section-overlay"></div>
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
 
-        <div class="section-content">
-            <p class="eyebrow">01 / AUTOR</p>
-            <h2>Ozo</h2>
-            <div class="gold-line"></div>
-            <p>
-                Nebojša Ozimić je književnik, pesnik, prozaista,
-                dramski pisac i istoričar iz Niša. Njegovo stvaralaštvo
-                obuhvata romane, poeziju, dramska dela i publicistiku.
-                U njegovom književnom svetu susreću se čovek,
-                vreme, sećanje i sudbina.
-            </p>
-            <a href="biografija.html" class="text-link">BIOGRAFIJA →</a>
-        </div>
-    </section>
+.nav-links a {
+    color: var(--cream);
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color .3s ease;
+}
 
-    <section class="content-section miris-section" id="miris">
-        <div class="section-background">
-            <img src="assets/miris-bagrema.jpg" alt="Roman Miris bagrema">
-        </div>
-        <div class="section-overlay"></div>
+.nav-links a:hover {
+    color: var(--gold);
+}
 
-        <div class="section-content">
-            <p class="eyebrow">02 / ROMAN</p>
-            <h2>Miris bagrema</h2>
-            <div class="gold-line"></div>
-            <p>
-                Novi roman Nebojše Ozimića.
-                Književna priča koja otvara prostor za susret
-                sa ljudskim sudbinama, sećanjima i vremenom.
-            </p>
-            <a href="miris-bagrema.html" class="text-link">O ROMANU →</a>
-        </div>
-    </section>
+.hero-content {
+    width: min(760px, 86%);
+    margin-left: 10%;
+    padding: 100px 0;
+    animation: fadeIn 1.2s ease both;
+}
 
-    <section class="content-section literature-section" id="knjizevnost">
-        <div class="section-background">
-            <img src="assets/knjige.jpg" alt="Književno stvaralaštvo">
-        </div>
-        <div class="section-overlay"></div>
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
 
-        <div class="section-content">
-            <p class="eyebrow">03 / STVARALAŠTVO</p>
-            <h2>Proza i poezija</h2>
-            <div class="gold-line"></div>
-            <p>
-                Romani, zbirke poezije, drame i prozna ostvarenja.
-                Pregled književnog opusa, od prvih objavljenih
-                dela do najnovijih izdanja.
-            </p>
-            <a href="knjizevnost.html" class="text-link">KNJIŽEVNI OPUS →</a>
-        </div>
-    </section>
+.hero h1 {
+    color: var(--white);
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.08;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
 
-    <section class="content-section history-section" id="istorija">
-        <div class="section-background">
-            <img src="assets/milanski-edikt.jpg" alt="Milanski edikt">
-        </div>
-        <div class="section-overlay"></div>
+.hero-content > p:not(.subtitle) {
+    color: var(--cream);
+    font-size: clamp(17px, 2vw, 21px);
+    margin-bottom: 35px;
+}
 
-        <div class="section-content">
-            <p class="eyebrow">04 / ISTRAŽIVANJE</p>
-            <h2>Istorija i muzejski rad</h2>
-            <div class="gold-line"></div>
-            <p>
-                Istorijska istraživanja, muzejska delatnost
-                i dokumentovanje prošlosti. Posebno mesto
-                zauzimaju istorija Niša, Milanski edikt
-                i istraživanje logora na Crvenom krstu.
-            </p>
-            <a href="istorija.html" class="text-link">ISTORIJSKI RAD →</a>
-        </div>
-    </section>
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    border: 1px solid var(--gold);
+    color: var(--cream);
+    letter-spacing: 1.5px;
+    font-size: 12px;
+    text-transform: uppercase;
+    transition: background .3s ease, color .3s ease;
+}
 
-</main>
+.btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
 
-<footer>
-    <div class="footer-brand">NEBOJŠA OZIMIĆ <span>OZO</span></div>
-    <p>Književnost · Istorija · Sećanje</p>
-    <p class="copyright">© 2026 Nebojša Ozimić Ozo. Sva prava zadržana.</p>
-</footer>
+/* SADRŽAJNE CELINE */
 
-<script src="script.js"></script>
-</body>
-</html>
+.content-section {
+    position: relative;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+    background-color: var(--dark-soft);
+    background-size: cover;
+    background-position: center;
+    isolation: isolate;
+}
+
+.content-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(25,22,21,.92) 0%,
+        rgba(25,22,21,.76) 48%,
+        rgba(25,22,21,.35) 100%
+    );
+    z-index: -1;
+}
+
+.section-inner {
+    width: min(620px, 100%);
+    padding: 25px 0;
+}
+
+.section-inner h2 {
+    color: var(--gold);
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 400;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.section-inner p {
+    color: var(--cream);
+    font-size: 18px;
+    margin-bottom: 20px;
+    max-width: 590px;
+}
+
+.section-inner .btn {
+    margin-top: 18px;
+}
+
+/* DONJI DEO */
+
+footer {
+    background: #191716;
+    padding: 45px 20px;
+    text-align: center;
+    color: var(--cream);
+}
+
+footer p {
+    margin: 7px 0;
+    font-size: 14px;
+    color: #c5b9a8;
+}
+
+footer p:first-child {
+    color: var(--gold);
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+/* ANIMACIJE */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* MOBILNI UREĐAJI */
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 85vh;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        margin-left: 7%;
+        width: 86%;
+        padding-top: 120px;
+    }
+
+    .content-section {
+        min-height: 500px;
+        padding: 75px 7%;
+        background-position: center;
+    }
+
+    .section-inner p {
+        font-size: 16px;
+    }
+}
