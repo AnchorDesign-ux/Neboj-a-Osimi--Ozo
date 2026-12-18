@@ -28,7 +28,7 @@ body {
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translateX(0, 0);
+    transform: translateX(0, 5mm);
     pointer-events: none;
 }
 .zona {
