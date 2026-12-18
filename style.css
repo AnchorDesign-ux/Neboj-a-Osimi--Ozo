@@ -30,6 +30,7 @@ body {
     inset: 0;
     transform: translateX(10mm, 10mm);
     pointer-events: none;
+    border: 2px solidred;
 }
 .zona {
     position: absolute;
