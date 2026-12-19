@@ -64,33 +64,32 @@ body {
 /* POZICIJE POSTOJEĆA ČETIRI DUGMETA */
 
 .zona-1 {
-    left: 14%;
-    top: calc(19% - 4mm);
-    width: 12.375%;
-    height: 5.25%;
+    left: 10.90625%;
+    top: calc(17.6875% - 8mm);
+    width: 18.5625%;
+    height: 7.875%;
 }
 
 .zona-2 {
-    left: 26.375%;
-    top: calc(19% - 4mm);
-    width: 16.5%;
-    height: 5.25%;
+    left: 24.3125%;
+    top: calc(17.6875% - 8mm);
+    width: 24.75%;
+    height: 7.875%;
 }
 
 .zona-3 {
     left: 42.875%;
-    top: calc(19% - 4mm);
-    width: 16.5%;
-    height: 5.25%;
+    top: calc(17.6875% - 8mm);
+    width: 24.75%;
+    height: 7.875%;
 }
 
 .zona-4 {
-    left: 59.375%;
-    top: calc(19% - 4mm);
-    width: 16.5%;
-    height: 5.25%;
+    left: 61.4375%;
+    top: calc(17.6875% - 8mm);
+    width: 24.75%;
+    height: 7.875%;
 }
-
 
 /* HOVER EFEKAT POSTOJEĆA ČETIRI DUGMETA */
 
