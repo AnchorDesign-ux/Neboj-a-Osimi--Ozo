@@ -87,7 +87,7 @@ body {
 }
 
 .zona-2 {
-    left: 134,63mm;
+    left: 180.80mm;
     top: 34.12mm;
     width: 52mm;
     height: 15.75mm;
@@ -161,7 +161,7 @@ body {
 .zona-5:hover,
 .zona-5:focus-visible {
     background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
+    border-color: none;
     box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
     outline: none;
 }
@@ -204,7 +204,7 @@ body {
 .zona-6:hover,
 .zona-6:focus-visible {
     background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
+    border-color: none;
     box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
     outline: none;
 }
@@ -231,7 +231,7 @@ body {
 .zona-7:hover,
 .zona-7:focus-visible {
     background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
+    border-color: none;
     box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
     outline: none;
 }
@@ -258,7 +258,7 @@ body {
 .zona-8:hover,
 .zona-8:focus-visible {
     background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
+    border-color: none;
     box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
     outline: none;
 }
