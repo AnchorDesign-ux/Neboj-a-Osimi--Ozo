@@ -50,7 +50,7 @@ body {
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translate(55mm, 5.5mm);
+    transform: translate(65mm, 8mm);
     pointer-events: none;
 }
 
@@ -134,8 +134,8 @@ body {
     display: block;
     pointer-events: auto;
 
-    left: 90mm;
-    top: 150mm;
+    left: 40mm;
+    top: 200mm;
 
     width: 50mm;
     height: 10mm;
