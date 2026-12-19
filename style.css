@@ -50,7 +50,7 @@ body {
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translate(67mm, 10mm);
+    transform: translate(68mm, 10mm);
     pointer-events: none;
 }
 
@@ -74,34 +74,38 @@ body {
    POSTOJEĆI KOD – NE MENJATI
 ========================================= */
 
+/* =========================================
+   NAVIGACIJA – MILIMETARSKE KOORDINATE
+   Radna osnova: 1600 × 900 CSS px
+========================================= */
+
 .zona-1 {
-    left: 10.90625%;
-    top: calc(17.6875% - 8mm);
-    width: 18.5625%;
-    height: 7.875%;
+    left: 46.17mm;
+    top: 34.12mm;
+    width: 78.58mm;
+    height: 18.75mm;
 }
 
 .zona-2 {
-    left: 24.3125%;
-    top: calc(17.6875% - 8mm);
-    width: 24.75%;
-    height: 7.875%;
+    left: 102.92mm;
+    top: 34.12mm;
+    width: 104.77mm;
+    height: 18.75mm;
 }
 
 .zona-3 {
-    left: 42.875%;
-    top: calc(17.6875% - 8mm);
-    width: 24.75%;
-    height: 7.875%;
+    left: 181.50mm;
+    top: 34.12mm;
+    width: 104.77mm;
+    height: 18.75mm;
 }
 
 .zona-4 {
-    left: 61.4375%;
-    top: calc(17.6875% - 8mm);
-    width: 24.75%;
-    height: 7.875%;
+    left: 260.09mm;
+    top: 34.12mm;
+    width: 104.77mm;
+    height: 18.75mm;
 }
-
 
 /* =========================================
    5. HOVER EFEKAT GLAVNE NAVIGACIJE
