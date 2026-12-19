@@ -115,7 +115,7 @@ body {
 .zona:hover,
 .zona:focus-visible {
     background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
+    border-color: none;
     box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
     outline: none;
 }
