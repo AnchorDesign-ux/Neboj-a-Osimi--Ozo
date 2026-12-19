@@ -1,6 +1,7 @@
 
 /* =========================================
-   OSNOVNA PODEŠAVANJA
+   1. OSNOVNA PODEŠAVANJA
+   ZAJEDNIČKA ZA SAJT
 ========================================= */
 
 * {
@@ -19,6 +20,12 @@ body {
     background: #171513;
 }
 
+
+/* =========================================
+   2. NASLOVNA STRANA
+   POSTOJEĆI KOD – NE MENJATI
+========================================= */
+
 .naslovna {
     position: relative;
     width: 100%;
@@ -34,15 +41,16 @@ body {
     height: auto;
 }
 
+
 /* =========================================
-   POSTOJEĆA NAVIGACIJA – ČETIRI DUGMETA
-   OVAJ BLOK JE SAČUVAN
+   3. GLAVNA NAVIGACIJA
+   POSTOJEĆI KOD – NE MENJATI
 ========================================= */
 
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translate(58mm, 8mm);
+    transform: translate(55mm, 5.5mm);
     pointer-events: none;
 }
 
@@ -61,7 +69,10 @@ body {
 }
 
 
-/* POZICIJE POSTOJEĆA ČETIRI DUGMETA */
+/* =========================================
+   4. POZICIJE POSTOJEĆA ČETIRI DUGMETA
+   POSTOJEĆI KOD – NE MENJATI
+========================================= */
 
 .zona-1 {
     left: 10.90625%;
@@ -91,7 +102,11 @@ body {
     height: 7.875%;
 }
 
-/* HOVER EFEKAT POSTOJEĆA ČETIRI DUGMETA */
+
+/* =========================================
+   5. HOVER EFEKAT GLAVNE NAVIGACIJE
+   POSTOJEĆI KOD – NE MENJATI
+========================================= */
 
 .zona:hover,
 .zona:focus-visible {
@@ -103,15 +118,15 @@ body {
 
 
 /* =========================================
-   D5 – POTPUNO NEZAVISNO DUGME
+   6. D5 – NEZAVISNO DUGME
+   POSTOJEĆI KOD – NE MENJATI
 
-   X = 40 mm
+   X = 90 mm
    Y = 150 mm
    W = 50 mm
    H = 10 mm
 
-   Nije unutar .navigacija.
-   Ne nasleđuje njen transform.
+   D5 nije unutar .navigacija.
 ========================================= */
 
 .zona-5 {
@@ -135,7 +150,9 @@ body {
 }
 
 
-/* HOVER EFEKAT SAMO ZA D5 */
+/* =========================================
+   7. HOVER EFEKAT D5 DUGMETA
+========================================= */
 
 .zona-5:hover,
 .zona-5:focus-visible {
@@ -147,7 +164,7 @@ body {
 
 
 /* =========================================
-   PRILAGOĐAVANJE MANJIM EKRANIMA
+   8. MOBILNI PRIKAZ NASLOVNE STRANE
 ========================================= */
 
 @media (max-width: 600px) {
@@ -156,25 +173,273 @@ body {
         width: 100%;
     }
 
-    /*
-       Navigacija ostaje u svom postojećem
-       položaju. D5 ostaje zaseban element.
-    */
-
 }
 
 
 /* =========================================
-   POSTOJEĆI STILOVI SADRŽAJNIH STRANICA
-   OVAJ DEO DODATI/SAČUVATI IZ PRETHODNOG CSS-a
+   9. KNJIŽEVNI OPUS – OSNOVNI STIL
+   NOVI DODATAK
 ========================================= */
 
-/*
-   Ovde ostaju tvoji postojeći stilovi za:
-   .knjizevnost-page
-   .content-section
-   ostale sadržajne stranice i elemente.
+.knjizevnost-page {
+    background: #171513;
+    color: #e8dfd0;
+    font-family: Georgia, "Times New Roman", serif;
+}
 
-   Njih ne treba brisati niti zamenjivati
-   ovim blokom ako se već nalaze u starom CSS-u.
-*/
+
+/* =========================================
+   10. KNJIŽEVNOST – ZAGLAVLJE I NAVIGACIJA
+========================================= */
+
+.knjizevnost-page .site-header {
+    min-height: 75px;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #211e1a;
+    border-bottom: 1px solid #80683f;
+}
+
+.knjizevnost-page .site-logo {
+    color: #d6b477;
+    text-decoration: none;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.knjizevnost-page .site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.knjizevnost-page .site-header nav a {
+    color: #c9bdab;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: color .25s ease;
+}
+
+.knjizevnost-page .site-header nav a:hover,
+.knjizevnost-page .site-header nav a.active {
+    color: #d6b477;
+}
+
+
+/* =========================================
+   11. KNJIŽEVNOST – UVODNI DEO
+========================================= */
+
+.knjizevnost-page .literary-hero {
+    text-align: center;
+    padding: 100px 20px 85px;
+    background: linear-gradient(135deg, #29231d, #171513 70%);
+}
+
+.knjizevnost-page .eyebrow {
+    color: #b99a64;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.knjizevnost-page .literary-hero h1 {
+    color: #e0c18b;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.knjizevnost-page .literary-intro {
+    color: #c9bdab;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.knjizevnost-page .gold-line {
+    width: 90px;
+    height: 1px;
+    background: #b99a64;
+    margin: 35px auto 0;
+}
+
+
+/* =========================================
+   12. KNJIŽEVNOST – SADRŽAJNE CELINE
+========================================= */
+
+.knjizevnost-page .literary-section {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 65px 30px;
+    border-bottom: 1px solid rgba(185,154,100,.2);
+}
+
+.knjizevnost-page .section-heading {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.knjizevnost-page .section-heading > span {
+    color: #b99a64;
+    font-size: 35px;
+    opacity: .8;
+}
+
+.knjizevnost-page .section-heading h2 {
+    color: #e0c18b;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.knjizevnost-page .section-heading p {
+    color: #a99c8b;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   13. KNJIŽEVNOST – KNJIGE I KORICE
+========================================= */
+
+.knjizevnost-page .book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.knjizevnost-page .book-card {
+    text-align: center;
+    padding: 20px;
+    background: #211e1a;
+    border: 1px solid rgba(185,154,100,.2);
+    transition: transform .3s ease, border-color .3s ease;
+}
+
+.knjizevnost-page .book-card:hover {
+    transform: translateY(-6px);
+    border-color: #b99a64;
+}
+
+.knjizevnost-page .book-card img,
+.knjizevnost-page .book-placeholder {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    background: #29231d;
+}
+
+.knjizevnost-page .book-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d6b477;
+    font-size: 23px;
+    letter-spacing: 2px;
+    border: 1px solid #80683f;
+}
+
+.knjizevnost-page .book-card h3 {
+    color: #e0c18b;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.knjizevnost-page .book-card p {
+    color: #a99c8b;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   14. KNJIŽEVNOST – DRAMSKO STVARALAŠTVO
+========================================= */
+
+.knjizevnost-page .drama-list {
+    border-top: 1px solid rgba(185,154,100,.3);
+}
+
+.knjizevnost-page .drama-list p {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 19px 5px;
+    color: #d5c9b8;
+    border-bottom: 1px solid rgba(185,154,100,.2);
+    font-size: 17px;
+}
+
+.knjizevnost-page .drama-list span {
+    color: #b99a64;
+}
+
+
+/* =========================================
+   15. KNJIŽEVNOST – PODNOŽJE STRANICE
+========================================= */
+
+.knjizevnost-page .site-footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #211e1a;
+}
+
+.knjizevnost-page .site-footer p {
+    color: #d6b477;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.knjizevnost-page .site-footer a {
+    color: #b9ad9c;
+    text-decoration: none;
+}
+
+.knjizevnost-page .site-footer a:hover {
+    color: #d6b477;
+}
+
+
+/* =========================================
+   16. KNJIŽEVNOST – MOBILNI PRIKAZ
+========================================= */
+
+@media (max-width: 700px) {
+
+    .knjizevnost-page .site-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .knjizevnost-page .site-header nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .knjizevnost-page .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .knjizevnost-page .literary-section {
+        padding: 45px 20px;
+    }
+
+    .knjizevnost-page .literary-hero {
+        padding: 70px 20px;
+    }
+
+    .knjizevnost-page .drama-list p {
+        font-size: 15px;
+    }
+
+}
