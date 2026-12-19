@@ -1,862 +1,208 @@
-
-/* =========================================
-   1. OSNOVNA PODEŠAVANJA
-   ZAJEDNIČKA ZA SAJT
-========================================= */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html,
-body {
-    width: 100%;
-    min-height: 100%;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-    background: #171513;
-}
-
-
-/* =========================================
-   2. NASLOVNA STRANA
-   POSTOJEĆI KOD – NE MENJATI
-========================================= */
-
-.naslovna {
-    position: relative;
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    line-height: 0;
-    overflow: hidden;
-}
-
-.naslovna-slika {
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-
-/* =========================================
-   3. GLAVNA NAVIGACIJA
-   POSTOJEĆI KOD – NE MENJATI
-========================================= */
-
-.navigacija {
-    position: absolute;
-    inset: 0;
-    transform: translate(63mm, 4mm);
-    pointer-events: none;
-}
-
-.zona {
-    position: absolute;
-    display: block;
-    pointer-events: auto;
-
-    border: 1px solid red;
-    border-radius: 5px;
-
-    transition:
-        background 0.25s ease,
-        border-color 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-
-/* =========================================
-   4. POZICIJE POSTOJEĆA ČETIRI DUGMETA
-   POSTOJEĆI KOD – NE MENJATI
-========================================= */
-
-/* =========================================
-   NAVIGACIJA – MILIMETARSKE KOORDINATE
-   Radna osnova: 1600 × 900 CSS px
-========================================= */
-
-.zona-1 {
-    left: 46.17mm;
-    top: 34.12mm;
-    width: 47.29mm;
-    height: 15.75mm;
-}
-
-.zona-2 {
-    left: 134,63mm;
-    top: 34.12mm;
-    width: 52mm;
-    height: 15.75mm;
-}
-
-.zona-3 {
-    left: 181.50mm;
-    top: 34.12mm;
-    width: 52mm;
-    height: 15.75mm;
-}
-
-.zona-4 {
-    left: 260.09mm;
-    top: 34.12mm;
-    width: 52mm;
-    height: 15.75mm;
-}
-
-/* =========================================
-   5. HOVER EFEKAT GLAVNE NAVIGACIJE
-   POSTOJEĆI KOD – NE MENJATI
-========================================= */
-
-.zona:hover,
-.zona:focus-visible {
-    background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
-    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
-    outline: none;
-}
-
-
-/* =========================================
-   6. D5 – NEZAVISNO DUGME
-   POSTOJEĆI KOD – NE MENJATI
-
-   X = 90 mm
-   Y = 150 mm
-   W = 50 mm
-   H = 10 mm
-
-   D5 nije unutar .navigacija.
-========================================= */
-
-.zona-5 {
-    position: absolute;
-    display: block;
-    pointer-events: auto;
-
-    left: 0mm;
-    top: 182mm;
-
-    width: 62mm;
-    height: 30mm;
-
-    border: 1px solid transparent;
-    border-radius: 5px;
-
-    transition:
-        background 0.25s ease,
-        border-color 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-
-/* =========================================
-   7. HOVER EFEKAT D5 DUGMETA
-========================================= */
-
-.zona-5:hover,
-.zona-5:focus-visible {
-    background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
-    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
-    outline: none;
-}
-
-
-/* =========================================
-   D6 – POTPUNO NEZAVISNO DUGME
-
-   X = 68 mm
-   Y = 182 mm
-   W = 60 mm
-   H = 30 mm
-
-   Ostali elementi isti kao D5.
-========================================= */
-
-.zona-6 {
-    position: absolute;
-    display: block;
-    pointer-events: auto;
-
-    left: 62mm;
-    top: 182mm;
-
-    width: 65mm;
-    height: 30mm;
-
-    border: 1px solid transparent;
-    border-radius: 5px;
-
-    transition:
-        background 0.25s ease,
-        border-color 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-
-/* HOVER EFEKAT SAMO ZA D6 */
-
-.zona-6:hover,
-.zona-6:focus-visible {
-    background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
-    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
-    outline: none;
-}
-
-
-/* ZONA D7 – IDENTIČNA D6, PROMENJENA X KOORDINATA */
-
-.zona-7 {
-    position: absolute;
-    left: 128mm;
-    top: 182mm;
-    width: 60mm;
-    height: 30mm;
-    display: block;
-    pointer-events: auto;
-    background: transparent;
-    border: 1px solid transparent;
-    border-radius: 5px;
-    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-/* HOVER EFEKAT SAMO ZA D7 */
-
-.zona-7:hover,
-.zona-7:focus-visible {
-    background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
-    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
-    outline: none;
-}
-
-
-/* ZONA D8 – IDENTIČNA D6, PROMENJENA X KOORDINATA */
-
-.zona-8 {
-    position: absolute;
-    left: 188mm;
-    top: 182mm;
-    width: 60mm;
-    height: 30mm;
-    display: block;
-    pointer-events: auto;
-    background: transparent;
-    border: 1px solid transparent;
-    border-radius: 5px;
-    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-/* HOVER EFEKAT SAMO ZA D8 */
-
-.zona-8:hover,
-.zona-8:focus-visible {
-    background: rgba(218, 180, 105, 0.16);
-    border-color: rgba(218, 180, 105, 0.8);
-    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
-    outline: none;
-}
-
-/* =========================================
-   8. MOBILNI PRIKAZ NASLOVNE STRANE
-========================================= */
-
-
-@media (max-width: 600px) {
-
-    .naslovna {
-        width: 100%;
-    }
-
-}
-
-
-/* =========================================
-   9. KNJIŽEVNI OPUS – OSNOVNI STIL
-   NOVI DODATAK
-========================================= */
-
-.knjizevnost-page {
-    background: #171513;
-    color: #e8dfd0;
-    font-family: Georgia, "Times New Roman", serif;
-}
-
-
-/* =========================================
-   10. KNJIŽEVNOST – ZAGLAVLJE I NAVIGACIJA
-========================================= */
-
-.knjizevnost-page .site-header {
-    min-height: 75px;
-    padding: 20px 6%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 20px;
-    background: #211e1a;
-    border-bottom: 1px solid #80683f;
-}
-
-.knjizevnost-page .site-logo {
-    color: #d6b477;
-    text-decoration: none;
-    font-size: 19px;
-    letter-spacing: 2px;
-}
-
-.knjizevnost-page .site-header nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
-.knjizevnost-page .site-header nav a {
-    color: #c9bdab;
-    text-decoration: none;
-    font-size: 12px;
-    letter-spacing: 1px;
-    transition: color .25s ease;
-}
-
-.knjizevnost-page .site-header nav a:hover,
-.knjizevnost-page .site-header nav a.active {
-    color: #d6b477;
-}
-
-
-/* =========================================
-   11. KNJIŽEVNOST – UVODNI DEO
-========================================= */
-
-.knjizevnost-page .literary-hero {
-    text-align: center;
-    padding: 100px 20px 85px;
-    background: linear-gradient(135deg, #29231d, #171513 70%);
-}
-
-.knjizevnost-page .eyebrow {
-    color: #b99a64;
-    font-size: 12px;
-    letter-spacing: 5px;
-    margin-bottom: 25px;
-}
-
-.knjizevnost-page .literary-hero h1 {
-    color: #e0c18b;
-    font-size: clamp(38px, 6vw, 68px);
-    font-weight: normal;
-    margin-bottom: 25px;
-}
-
-.knjizevnost-page .literary-intro {
-    color: #c9bdab;
-    font-size: 18px;
-    line-height: 1.8;
-}
-
-.knjizevnost-page .gold-line {
-    width: 90px;
-    height: 1px;
-    background: #b99a64;
-    margin: 35px auto 0;
-}
-
-
-/* =========================================
-   12. KNJIŽEVNOST – SADRŽAJNE CELINE
-========================================= */
-
-.knjizevnost-page .literary-section {
-    max-width: 1150px;
-    margin: 0 auto;
-    padding: 65px 30px;
-    border-bottom: 1px solid rgba(185,154,100,.2);
-}
-
-.knjizevnost-page .section-heading {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-    margin-bottom: 40px;
-}
-
-.knjizevnost-page .section-heading > span {
-    color: #b99a64;
-    font-size: 35px;
-    opacity: .8;
-}
-
-.knjizevnost-page .section-heading h2 {
-    color: #e0c18b;
-    font-size: 30px;
-    font-weight: normal;
-    margin-bottom: 8px;
-}
-
-.knjizevnost-page .section-heading p {
-    color: #a99c8b;
-    font-size: 15px;
-}
-
-
-/* =========================================
-   13. KNJIŽEVNOST – KNJIGE I KORICE
-========================================= */
-
-.knjizevnost-page .book-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.knjizevnost-page .book-card {
-    text-align: center;
-    padding: 20px;
-    background: #211e1a;
-    border: 1px solid rgba(185,154,100,.2);
-    transition: transform .3s ease, border-color .3s ease;
-}
-
-.knjizevnost-page .book-card:hover {
-    transform: translateY(-6px);
-    border-color: #b99a64;
-}
-
-.knjizevnost-page .book-card img,
-.knjizevnost-page .book-placeholder {
-    width: 100%;
-    height: 260px;
-    object-fit: contain;
-    margin-bottom: 20px;
-    background: #29231d;
-}
-
-.knjizevnost-page .book-placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #d6b477;
-    font-size: 23px;
-    letter-spacing: 2px;
-    border: 1px solid #80683f;
-}
-
-.knjizevnost-page .book-card h3 {
-    color: #e0c18b;
-    font-size: 20px;
-    font-weight: normal;
-    margin-bottom: 10px;
-}
-
-.knjizevnost-page .book-card p {
-    color: #a99c8b;
-    font-size: 14px;
-}
-
-
-/* =========================================
-   14. KNJIŽEVNOST – DRAMSKO STVARALAŠTVO
-========================================= */
-
-.knjizevnost-page .drama-list {
-    border-top: 1px solid rgba(185,154,100,.3);
-}
-
-.knjizevnost-page .drama-list p {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 19px 5px;
-    color: #d5c9b8;
-    border-bottom: 1px solid rgba(185,154,100,.2);
-    font-size: 17px;
-}
-
-.knjizevnost-page .drama-list span {
-    color: #b99a64;
-}
-
-
-/* =========================================
-   15. KNJIŽEVNOST – PODNOŽJE STRANICE
-========================================= */
-
-.knjizevnost-page .site-footer {
-    padding: 40px 20px;
-    text-align: center;
-    background: #211e1a;
-}
-
-.knjizevnost-page .site-footer p {
-    color: #d6b477;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
-}
-
-.knjizevnost-page .site-footer a {
-    color: #b9ad9c;
-    text-decoration: none;
-}
-
-.knjizevnost-page .site-footer a:hover {
-    color: #d6b477;
-}
-
-
-/* =========================================
-   16. KNJIŽEVNOST – MOBILNI PRIKAZ
-========================================= */
-
-@media (max-width: 700px) {
-
-    .knjizevnost-page .site-header {
-        justify-content: center;
-        text-align: center;
-    }
-
-    .knjizevnost-page .site-header nav {
-        justify-content: center;
-        gap: 14px;
-    }
-
-    .knjizevnost-page .book-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .knjizevnost-page .literary-section {
-        padding: 45px 20px;
-    }
-
-    .knjizevnost-page .literary-hero {
-        padding: 70px 20px;
-    }
-
-    .knjizevnost-page .drama-list p {
-        font-size: 15px;
-    }
-
-}
-
-
-
-/* =====================================================================
-   17. BIOGRAFIJA OZA
-   Posebna pravila za stranicu biografija.html
-
-   VAŽNO:
-   - Svi selektori su ograničeni na .biografija-page.
-   - Ova sekcija ne menja naslovnu stranu ni stranicu književnog opusa.
-   - Osnovna paleta: tamno braon, krem i prigušeno zlatna.
-===================================================================== */
-
-/* ---------------------------------------------------------------------
-   17.1. OSNOVNI IZGLED STRANICE
---------------------------------------------------------------------- */
-
-.biografija-page {
-    min-height: 100vh;
-    background: #211712;
-    color: #e8dcc8;
-    font-family: Georgia, "Times New Roman", serif;
-    overflow-x: hidden;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.2. ZAGLAVLJE I GLAVNA NAVIGACIJA
---------------------------------------------------------------------- */
-
-.biografija-page .bio-header {
-    width: 100%;
-    padding: 18px 5%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 18px;
-    background: #281b15;
-    border-bottom: 1px solid rgba(218, 180, 105, 0.2);
-}
-
-.biografija-page .bio-logo {
-    color: #daba78;
-    text-decoration: none;
-    font-size: 19px;
-    letter-spacing: 2px;
-    font-weight: bold;
-}
-
-.biografija-page .bio-navigation {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 24px;
-}
-
-.biografija-page .bio-navigation a {
-    color: #d8c7ae;
-    text-decoration: none;
-    font-size: 15px;
-    transition: color 0.25s ease;
-}
-
-.biografija-page .bio-navigation a:hover,
-.biografija-page .bio-navigation a.active {
-    color: #daba78;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.3. CENTRALNI SADRŽAJ I UVODNI NASLOV
---------------------------------------------------------------------- */
-
-.biografija-page .bio-main {
-    width: min(1100px, 90%);
-    margin: 0 auto;
-}
-
-.biografija-page .bio-intro {
-    text-align: center;
-    padding: 65px 20px 45px;
-}
-
-.biografija-page .bio-eyebrow {
-    color: #c6a66c;
-    font-size: 12px;
-    letter-spacing: 4px;
-}
-
-.biografija-page .bio-intro h1 {
-    margin: 14px 0;
-    color: #e1c18a;
-    font-size: clamp(42px, 6vw, 66px);
-    font-weight: normal;
-}
-
-.biografija-page .bio-gold-line {
-    width: 65px;
-    height: 1px;
-    margin: 20px auto;
-    background: #c9a76a;
-}
-
-.biografija-page .bio-lead {
-    max-width: 650px;
-    margin: 0 auto;
-    color: #cdbda8;
-    font-size: 19px;
-    line-height: 1.7;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.4. PORTRET I POTPIS AUTORA
-   Fotografija ostaje bez filtera i dekorativnog okvira.
---------------------------------------------------------------------- */
-
-.biografija-page .bio-profile {
-    display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    align-items: center;
-    gap: 48px;
-    padding: 20px 0 65px;
-}
-
-.biografija-page .bio-portrait {
-    width: 100%;
-    max-width: 390px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-.biografija-page .bio-portrait-image {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 440px;
-    object-fit: contain;
-    border: none;
-    border-radius: 0;
-    filter: none;
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
-}
-
-.biografija-page .bio-signature {
-    margin-top: 17px;
-    color: #daba78;
-    font-family: "Brush Script MT", "Segoe Script", cursive;
-    font-size: clamp(25px, 3vw, 34px);
-    font-style: italic;
-    line-height: 1.3;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.5. TEKST OSNOVNE BIOGRAFIJE
---------------------------------------------------------------------- */
-
-.biografija-page .bio-profile-text h2 {
-    margin-bottom: 24px;
-    color: #e0c18d;
-    font-size: 30px;
-    font-weight: normal;
-}
-
-.biografija-page .bio-profile-text p {
-    margin-bottom: 17px;
-    color: #d4c5b1;
-    font-size: 16px;
-    line-height: 1.9;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.6. TEMATSKE CELINE BIOGRAFIJE
---------------------------------------------------------------------- */
-
-.biografija-page .bio-section {
-    position: relative;
-    padding: 55px 7%;
-    margin-bottom: 22px;
-    background: rgba(255, 255, 255, 0.025);
-}
-
-.biografija-page .bio-section-alt {
-    background: rgba(218, 180, 105, 0.055);
-}
-
-.biografija-page .bio-section-number {
-    display: block;
-    margin-bottom: 14px;
-    color: #a98955;
-    font-size: 14px;
-    letter-spacing: 3px;
-}
-
-.biografija-page .bio-section h2 {
-    margin-bottom: 15px;
-    color: #e0c18d;
-    font-size: 30px;
-    font-weight: normal;
-}
-
-.biografija-page .bio-section .bio-gold-line {
-    margin: 18px 0 25px;
-}
-
-.biografija-page .bio-section p {
-    max-width: 850px;
-    margin-bottom: 17px;
-    color: #d4c5b1;
-    font-size: 16px;
-    line-height: 1.9;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.7. LINK KA STRANICI KNJIŽEVNOG OPUSA
---------------------------------------------------------------------- */
-
-.biografija-page .bio-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 15px;
-    color: #daba78;
-    text-decoration: none;
-    font-size: 16px;
-    transition: color 0.25s ease;
-}
-
-.biografija-page .bio-link:hover {
-    color: #f0d8a8;
-}
-
-.biografija-page .bio-link span {
-    font-size: 21px;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.8. PODNOŽJE STRANICE
---------------------------------------------------------------------- */
-
-.biografija-page .bio-footer {
-    margin-top: 65px;
-    padding: 35px 20px;
-    text-align: center;
-    background: #281b15;
-    border-top: 1px solid rgba(218, 180, 105, 0.2);
-}
-
-.biografija-page .bio-footer p {
-    margin-bottom: 9px;
-    color: #daba78;
-    font-size: 17px;
-    letter-spacing: 3px;
-}
-
-.biografija-page .bio-footer span {
-    display: block;
-    margin-bottom: 18px;
-    color: #bca990;
-    font-size: 14px;
-}
-
-.biografija-page .bio-footer a {
-    color: #daba78;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-
-/* ---------------------------------------------------------------------
-   17.9. PRILAGOĐAVANJE MOBILNIM EKRANIMA
---------------------------------------------------------------------- */
-
-@media (max-width: 750px) {
-
-    .biografija-page .bio-header {
-        justify-content: center;
-        text-align: center;
-    }
-
-    .biografija-page .bio-navigation {
-        justify-content: center;
-        gap: 14px 19px;
-    }
-
-    .biografija-page .bio-profile {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .biografija-page .bio-portrait {
-        max-width: 340px;
-    }
-
-    .biografija-page .bio-portrait-image {
-        max-height: 400px;
-    }
-
-    .biografija-page .bio-profile-text {
-        padding: 0 5px;
-    }
-
-    .biografija-page .bio-section {
-        padding: 38px 7%;
-    }
-
-    .biografija-page .bio-intro {
-        padding-top: 45px;
-    }
-
-}
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Istorijska istraživanja Nebojše Ozimića: istorija Niša, logor Crveni krst, stradanje jevrejske zajednice i tragedija broda Helena Kanavarioti.">
+    <title>Istorijska istraživanja | Nebojša Ozimić Oza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="istorija-page">
+
+    <header class="history-header">
+        <a class="history-logo" href="index.html">NEBOJŠA OZIMIĆ OZA</a>
+        <nav class="history-navigation" aria-label="Glavna navigacija">
+            <a href="index.html">Naslovna</a>
+            <a href="biografija.html">Oza</a>
+            <a href="miris-bagrema.html">Miris bagrema</a>
+            <a href="knjizevnost.html">Proza i poezija</a>
+            <a class="active" href="istorijska-istrazivanja.html">Istorijska istraživanja</a>
+        </nav>
+    </header>
+
+    <section class="history-hero">
+        <p class="history-eyebrow">Istorija · Dokumenti · Sećanje</p>
+        <h1>Istorijska istraživanja</h1>
+        <p class="history-lead">
+            Istraživanje prošlosti nije samo beleženje događaja. To je traganje za
+            dokumentima, imenima i sudbinama ljudi, kao i čuvanje sećanja od zaborava.
+        </p>
+        <div class="history-gold-line"></div>
+    </section>
+
+    <main class="history-main">
+
+        <section class="history-intro">
+            <h2>Nebojša Ozimić – istoričar i istraživač</h2>
+            <p>
+                Prema biografskim podacima koje je autor objavio, Nebojša Ozimić
+                (Niš, 5. april 1962) po obrazovanju je profesor istorije i radio je
+                kao kustos-istoričar Narodnog muzeja u Nišu. Njegov istoriografski
+                rad obuhvata antičku i lokalnu istoriju, istoriju Niša, kao i
+                istraživanje logora Crveni krst i stradanja stanovništva tokom
+                Drugog svetskog rata.
+            </p>
+            <p>
+                Posebno mesto u njegovom radu zauzimaju prikupljanje istorijske
+                građe, identifikovanje žrtava, obrada svedočenja i istraživanje
+                načina na koji se kultura sećanja čuva u javnosti.
+            </p>
+            <a class="history-link" href="https://nebojsaozimic.wordpress.com/biografija/" target="_blank" rel="noopener">Biografski podaci autora ↗</a>
+            <a class="history-link" href="https://nebojsaozimic.wordpress.com/2010/01/06/bibliografija-naucnih-radova/" target="_blank" rel="noopener">Bibliografija radova ↗</a>
+        </section>
+
+        <section class="history-section">
+            <span class="history-kicker">Istraživačka celina 01</span>
+            <h2>Jevrejska zajednica u Nišu i logor Crveni krst</h2>
+            <p>
+                Istraživanja Nebojše Ozimića bave se životom niške jevrejske zajednice
+                pre rata, okupacionim merama, zatočeništvom i uništenjem zajednice
+                tokom Holokausta. Ova tema obrađena je u njegovim radovima i
+                publikacijama, među kojima su <em>Jevreji Niša</em>,
+                <em>Jevreji u logoru na Crvenom krstu</em> i naučni rad
+                <em>Jevrejska zajednica u Nišu: život i stradanje tokom 1941. godine</em>.
+            </p>
+            <p>
+                U radu objavljenom u zborniku <em>Srbija 1941</em> Ozimić razmatra
+                istorijat jevrejskog prisustva u Nišu, položaj zajednice uoči rata,
+                okupacione mere i sudbine ljudi koji su prošli kroz logor Crveni krst.
+                Njegov istraživački pristup povezuje lokalnu istoriju sa širim
+                istorijskim okvirom Holokausta u okupiranoj Srbiji.
+            </p>
+            <div class="history-facts">
+                <div class="history-fact">
+                    <strong>1941–1944.</strong>
+                    <span>Vremenski okvir delovanja logora Crveni krst</span>
+                </div>
+                <div class="history-fact">
+                    <strong>2014.</strong>
+                    <span>Objavljena publikacija „Jevreji u logoru na Crvenom krstu“</span>
+                </div>
+                <div class="history-fact">
+                    <strong>2023.</strong>
+                    <span>Objavljen rad o životu i stradanju niške jevrejske zajednice 1941.</span>
+                </div>
+            </div>
+            <h3>Odabrane publikacije i radovi</h3>
+            <ul class="history-source-list">
+                <li><em>Jevreji Niša</em> (1999; u bibliografskim zapisima postoje različite godine izdanja koje treba proveriti prema konkretnom primerku).</li>
+                <li><em>Jevreji u logoru na Crvenom krstu</em>, Narodni muzej, 2014.</li>
+                <li><em>Žrtve lagera Niš (1941–1944)</em>, koautorska monografija, 2014; drugo izdanje 2016.</li>
+                <li><em>Jevrejska zajednica u Nišu: život i stradanje tokom 1941. godine</em>, zbornik „Srbija 1941“, 2023.</li>
+                <li><em>Sećanje na holokaust i muzej Crvenog krsta u Nišu</em>, 2017.</li>
+            </ul>
+            <a class="history-link" href="https://holocaust.rs/logor-na-crvenom-krstu/" target="_blank" rel="noopener">Istorijski pregled logora – holocaust.rs ↗</a>
+            <a class="history-link" href="https://www.2.muzejgenocida.rs/images/Zbornik%20radova%20Srbija%201941..pdf" target="_blank" rel="noopener">Zbornik „Srbija 1941“ – Muzej žrtava genocida ↗</a>
+            <a class="history-link" href="https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/210506764" target="_blank" rel="noopener">COBISS – „Žrtve lagera Niš“ ↗</a>
+        </section>
+
+        <section class="history-section alt">
+            <span class="history-kicker">Istraživačka celina 02</span>
+            <h2>„Helena Kanavarioti“ – tragedija na Solunskom zalivu</h2>
+            <p>
+                Tekst Nebojše Ozimića <em>Brod Helena Kanavarioti, prsten i Ozimići</em>,
+                objavljen 24. maja 2017, povezuje istorijski događaj iz Drugog svetskog
+                rata sa porodičnim sećanjem. Autor piše o potonuću broda 27. maja 1941.
+                u Solunskom zalivu i o svom dedi Franju Ozimiću, koji je bio među
+                jugoslovenskim vojnicima na brodu i nije preživeo tragediju.
+            </p>
+            <p>
+                U središtu teksta nalazi se sećanje na Artu Ozimić i venčani prsten
+                koji je, prema porodičnoj priči koju autor prenosi, more izbacilo na
+                obalu. Ozimić opisuje i posetu Zejtinliku 2001. godine, gde je prvi
+                put stao pred mesto na kojem počivaju posmrtni ostaci njegovog dede.
+            </p>
+            <p>
+                Ovaj tekst ima dvostruku vrednost: predstavlja lično porodično
+                svedočanstvo i podsticaj da se šire istraži sudbina jugoslovenskih
+                zarobljenika transportovanih preko Egejskog mora.
+            </p>
+            <div class="history-note">
+                <strong>Napomena o brojkama:</strong> u autorovom tekstu navedeno je
+                505 ljudi na brodu, 214 stradalih i 289 preživelih. Zbir poslednja
+                dva podatka iznosi 503, pa brojčane podatke treba dodatno proveriti
+                u nezavisnim arhivskim ili vojnim izvorima pre njihovog konačnog
+                predstavljanja kao utvrđene činjenice.
+            </div>
+            <a class="history-link" href="https://nebojsaozimic.wordpress.com/2017/05/24/brod-helena-kanavarioti-prsten-i-ozimici/" target="_blank" rel="noopener">Pročitajte originalni tekst Nebojše Ozimića ↗</a>
+            <a class="history-link" href="https://mass.cultureelerfgoed.nl/ss-helena" target="_blank" rel="noopener">Pomorska istorija broda – Maritime Stepping Stones ↗</a>
+        </section>
+
+        <section class="history-section">
+            <span class="history-kicker">Istraživačka celina 03</span>
+            <h2>Niš u Drugom svetskom ratu</h2>
+            <p>
+                Ozimićev rad obuhvata i druge aspekte okupacione istorije Niša:
+                hapšenja građana, sudbine zatočenika, bekstva iz logora, oslobođenje
+                grada i prve mesece nove vlasti. Posebno se izdvajaju istraživanja
+                o pripadnicima različitih društvenih i profesionalnih grupa koji su
+                bili zatočeni ili stradali u logoru Crveni krst.
+            </p>
+            <div class="history-publications">
+                <article class="publication-item">
+                    <h3>Žrtve lagera Niš (1941–1944)</h3>
+                    <p>Obimna koautorska monografija posvećena žrtvama i istorijskoj građi o niškom logoru.</p>
+                </article>
+                <article class="publication-item">
+                    <h3>Niš oktobra 1944.</h3>
+                    <p>Publikacija o oslobođenju Niša, u koautorstvu sa Aleksandrom Dinčićem i Ivanom Mitićem.</p>
+                </article>
+                <article class="publication-item">
+                    <h3>Bekstva iz niškog logora</h3>
+                    <p>Rad o negovanju sećanja na bekstva iz logora u posleratnom periodu, objavljen 2022.</p>
+                </article>
+                <article class="publication-item">
+                    <h3>Memorijalni kompleks „12. februar“</h3>
+                    <p>Istraživanje formiranja muzejske zbirke i razvoja kulture sećanja, objavljeno 2023.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="history-section alt">
+            <span class="history-kicker">Istraživačka celina 04</span>
+            <h2>Antička i lokalna istorija</h2>
+            <p>
+                Istoriografski opus Nebojše Ozimića obuhvata i antičku prošlost
+                Niša i prostora Gornje Mezije, Konstantina Velikog, kao i kulturnu
+                i društvenu istoriju grada. Među naslovima koji predstavljaju ovu
+                oblast nalaze se <em>Vojskovođa, car, svetac</em>,
+                <em>Rečnik Gornje Mezije</em>, <em>Kratka istorija Niša</em> i
+                publikacije o Milanskom ediktu.
+            </p>
+            <p>
+                Ova istraživanja povezuju lokalno nasleđe sa širim istorijskim
+                procesima i predstavljaju važan deo autorovog rada na popularizaciji
+                istorije Niša.
+            </p>
+        </section>
+
+        <section class="history-section">
+            <span class="history-kicker">Bibliografija i izvori</span>
+            <h2>Odabrana literatura i dokumentacija</h2>
+            <p>
+                Spisak u nastavku predstavlja izbor radova relevantnih za teme
+                obrađene na ovoj stranici. Bibliografski podaci i godine izdanja
+                preuzeti su iz autorove objavljene bibliografije i kataloških zapisa;
+                za konačnu bibliografiju preporučuje se provera svakog izdanja.
+            </p>
+            <ul class="history-source-list">
+                <li><a href="https://nebojsaozimic.wordpress.com/2010/01/06/bibliografija-naucnih-radova/" target="_blank" rel="noopener">Nebojša Ozimić – Bibliografija naučnih radova</a></li>
+                <li><a href="https://nebojsaozimic.wordpress.com/biografija/" target="_blank" rel="noopener">Nebojša Ozimić – Biografija</a></li>
+                <li><a href="https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/209759500" target="_blank" rel="noopener">COBISS – Pripadnici Jugoslovenske vojske u otadžbini u logoru Crveni krst</a></li>
+                <li><a href="https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/209762572" target="_blank" rel="noopener">COBISS – Concentration Camp at Red Cross</a></li>
+                <li><a href="https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/210506764" target="_blank" rel="noopener">COBISS – Žrtve lagera Niš (2014)</a></li>
+                <li><a href="https://plus-legacy.cobiss.net/cobiss/sr/sr_latn/bib/227002380" target="_blank" rel="noopener">COBISS – Žrtve lagera Niš, drugo izdanje (2016)</a></li>
+                <li><a href="https://mass.cultureelerfgoed.nl/ss-helena" target="_blank" rel="noopener">Maritime Stepping Stones – SS Helena</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="history-footer">
+        <p>NEBOJŠA OZIMIĆ OZA</p>
+        <a href="index.html">Povratak na naslovnu stranu</a>
+    </footer>
+
+</body>
+</html>
