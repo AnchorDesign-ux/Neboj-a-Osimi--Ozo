@@ -259,10 +259,26 @@ body {
 .zona-8:focus-visible {
     background: rgba(218, 180, 105, 0.16);
     border-color: none;
-  box-shadow: -8px 0 14px rgba(218, 180, 105, 0.35), 0 0 0 rgba(218, 180, 105, 0);
     outline: none;
+    box-shadow: none;
 }
 
+.zona-8:hover::after,
+.zona-8:focus-visible::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    pointer-events: none;
+    background: linear-gradient(
+        to right,
+        rgba(218, 180, 105, 0.35) 0%,
+        rgba(218, 180, 105, 0.25) 35%,
+        rgba(218, 180, 105, 0.10) 70%,
+        rgba(218, 180, 105, 0) 100%
+    );
+    filter: blur(7px);
+    z-index: -1;
+}
 /* =========================================
    8. MOBILNI PRIKAZ NASLOVNE STRANE
 ========================================= */
