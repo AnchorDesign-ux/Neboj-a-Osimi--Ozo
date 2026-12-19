@@ -50,7 +50,7 @@ body {
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translate(68mm, 10mm);
+    transform: translate(63mm, 5mm);
     pointer-events: none;
 }
 
@@ -82,7 +82,7 @@ body {
 .zona-1 {
     left: 46.17mm;
     top: 34.12mm;
-    width: 78.58mm;
+    width: 39.29mm;
     height: 18.75mm;
 }
 
@@ -141,7 +141,7 @@ body {
     left: 0mm;
     top: 182mm;
 
-    width: 55mm;
+    width: 60mm;
     height: 30mm;
 
     border: 1px solid transparent;
