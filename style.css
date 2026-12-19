@@ -28,7 +28,7 @@ body {
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translate(40mm, 2.5mm);
+    transform: translate(50mm, 3mm);
     pointer-events: none;
 }
 .zona {
@@ -74,8 +74,8 @@ body {
 .zona-5 {
     left: 290mm;
     top: 270mm;
-    width: 10mm;
-    height: 3mm;
+    width: 100mm;
+    height: 30mm;
 }
 .zona:hover,
 .zona:focus-visible {
