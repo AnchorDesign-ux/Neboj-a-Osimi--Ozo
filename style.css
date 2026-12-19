@@ -260,7 +260,7 @@ body {
     background: rgba(218, 180, 105, 0.16);
     border-color: none;
     outline: none;
-    box-shadow: none;
+    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
 }
 
 .zona-8:hover::after,
