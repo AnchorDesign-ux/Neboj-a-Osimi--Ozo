@@ -82,7 +82,7 @@ body {
 .zona-1 {
     left: 46.17mm;
     top: 34.12mm;
-    width: 44.29mm;
+    width: 47.29mm;
     height: 15.75mm;
 }
 
@@ -183,10 +183,10 @@ body {
     display: block;
     pointer-events: auto;
 
-    left: 68mm;
+    left: 62mm;
     top: 182mm;
 
-    width: 60mm;
+    width: 63mm;
     height: 30mm;
 
     border: 1px solid transparent;
