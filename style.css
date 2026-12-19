@@ -210,6 +210,46 @@ body {
 }
 
 
+/* D7 */
+.zona-7 {
+    position: absolute;
+    display: block;
+    pointer-events: auto;
+    left: 128mm;
+    top: 182mm;
+    width: 60mm;
+    height: 30mm;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* D8 */
+.zona-8 {
+    position: absolute;
+    display: block;
+    pointer-events: auto;
+    left: 188mm;
+    top: 182mm;
+    width: 60mm;
+    height: 30mm;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Zajednički efekat za D7 i D8 */
+.zona-7:hover,
+.zona-7:focus,
+.zona-8:hover,
+.zona-8:focus {
+    background: rgba(218, 180, 105, 0.16);
+    border-color: rgba(218, 180, 105, 0.8);
+    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
+    outline: none;
+}
+
+
 /* =========================================
    8. MOBILNI PRIKAZ NASLOVNE STRANE
 ========================================= */
