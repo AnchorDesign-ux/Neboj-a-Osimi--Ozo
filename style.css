@@ -443,3 +443,279 @@ body {
     }
 
 }
+
+
+/* =========================================
+   17 – BIOGRAFIJA OZA
+   Zasebni stilovi – ne menjaju postojeće stranice
+========================================= */
+
+.biografija-page {
+    background: #171513;
+    color: #e8dfd0;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.8;
+}
+
+/* ZAGLAVLJE */
+
+.biografija-page .bio-header {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    background: #211b17;
+    border-bottom: 1px solid rgba(218, 180, 105, 0.3);
+}
+
+.biografija-page .bio-logo {
+    color: #d8b477;
+    text-decoration: none;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.biografija-page .bio-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.biografija-page .bio-navigation a {
+    color: #d8cbb8;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.25s ease;
+}
+
+.biografija-page .bio-navigation a:hover,
+.biografija-page .bio-navigation a.active {
+    color: #d8b477;
+}
+
+/* GLAVNI SADRŽAJ */
+
+.biografija-page .bio-main {
+    width: min(1120px, 86%);
+    margin: 0 auto;
+}
+
+/* UVOD */
+
+.biografija-page .bio-intro {
+    padding: 100px 0 75px;
+    text-align: center;
+}
+
+.biografija-page .bio-eyebrow {
+    color: #c7a66c;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.biografija-page .bio-intro h1 {
+    margin: 15px 0;
+    color: #e0c18a;
+    font-size: clamp(55px, 8vw, 88px);
+    font-weight: normal;
+    letter-spacing: 5px;
+}
+
+.biografija-page .bio-gold-line {
+    width: 85px;
+    height: 2px;
+    margin: 22px auto;
+    background: #b99559;
+}
+
+.biografija-page .bio-lead {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #c9bba8;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* BIOGRAFSKI PROFIL */
+
+.biografija-page .bio-profile {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 55px;
+    align-items: center;
+    padding: 45px 0 85px;
+}
+
+.biografija-page .bio-image-box {
+    min-height: 440px;
+    aspect-ratio: 4 / 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    text-align: center;
+    background: #28211b;
+    border: 1px solid rgba(201, 166, 108, 0.55);
+    color: #d8b477;
+}
+
+.biografija-page .bio-image-box span {
+    font-size: 15px;
+    letter-spacing: 3px;
+}
+
+.biografija-page .bio-image-box small {
+    margin-top: 12px;
+    color: #a99a86;
+    font-size: 12px;
+}
+
+.biografija-page .bio-profile-text h2,
+.biografija-page .bio-section h2 {
+    margin-bottom: 20px;
+    color: #dfc18b;
+    font-size: 31px;
+    font-weight: normal;
+}
+
+.biografija-page .bio-profile-text p,
+.biografija-page .bio-section p {
+    margin-bottom: 18px;
+    color: #d0c4b4;
+    font-size: 16px;
+}
+
+/* TEMATSKE CELINE */
+
+.biografija-page .bio-section {
+    padding: 65px 8%;
+    margin-bottom: 35px;
+    background: #211b17;
+    border-left: 2px solid #a9854e;
+}
+
+.biografija-page .bio-section-alt {
+    background: #28211b;
+}
+
+.biografija-page .bio-section-number {
+    display: block;
+    margin-bottom: 10px;
+    color: #a9854e;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.biografija-page .bio-section .bio-gold-line {
+    margin: 20px 0 30px;
+}
+
+/* LINK KA KNJIŽEVNOSTI */
+
+.biografija-page .bio-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 0;
+    color: #d8b477;
+    text-decoration: none;
+    border-bottom: 1px solid #a9854e;
+    transition: color 0.25s ease;
+}
+
+.biografija-page .bio-link:hover {
+    color: #fff0d1;
+}
+
+.biografija-page .bio-link span {
+    margin-left: 10px;
+}
+
+/* ZAVRŠNI CITAT */
+
+.biografija-page .bio-quote {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.biografija-page .bio-quote p {
+    max-width: 750px;
+    margin: 25px auto;
+    color: #dfc18b;
+    font-size: clamp(22px, 3vw, 32px);
+    font-style: italic;
+}
+
+.biografija-page .bio-quote span {
+    color: #b9a78f;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* PODNOŽJE */
+
+.biografija-page .bio-footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #211b17;
+    border-top: 1px solid rgba(218, 180, 105, 0.3);
+}
+
+.biografija-page .bio-footer p {
+    color: #d8b477;
+    letter-spacing: 3px;
+}
+
+.biografija-page .bio-footer span {
+    display: block;
+    margin: 8px 0 15px;
+    color: #a99a86;
+    font-size: 13px;
+}
+
+.biografija-page .bio-footer a {
+    color: #d8b477;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* MOBILNI EKRANI */
+
+@media (max-width: 700px) {
+
+    .biografija-page .bio-header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .biografija-page .bio-navigation {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .biografija-page .bio-intro {
+        padding: 65px 0 45px;
+    }
+
+    .biografija-page .bio-profile {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .biografija-page .bio-image-box {
+        width: min(100%, 380px);
+        min-height: 400px;
+        margin: 0 auto;
+    }
+
+    .biografija-page .bio-section {
+        padding: 40px 25px;
+    }
+
+    .biografija-page .bio-quote {
+        padding: 60px 5%;
+    }
+}
