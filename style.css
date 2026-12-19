@@ -42,7 +42,7 @@ body {
 .navigacija {
     position: absolute;
     inset: 0;
-    transform: translate(50mm, 3mm);
+    transform: translate(55mm, 8mm);
     pointer-events: none;
 }
 
@@ -106,8 +106,8 @@ body {
 /* =========================================
    D5 – POTPUNO NEZAVISNO DUGME
 
-   X = 290 mm
-   Y = 150 mm
+   X = 90 mm
+   Y = 250 mm
    W = 50 mm
    H = 10 mm
 
@@ -120,8 +120,8 @@ body {
     display: block;
     pointer-events: auto;
 
-    left: 290mm;
-    top: 150mm;
+    left: 90mm;
+    top: 250mm;
 
     width: 50mm;
     height: 10mm;
