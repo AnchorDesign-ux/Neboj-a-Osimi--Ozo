@@ -168,8 +168,52 @@ body {
 
 
 /* =========================================
+   D6 – POTPUNO NEZAVISNO DUGME
+
+   X = 68 mm
+   Y = 182 mm
+   W = 60 mm
+   H = 30 mm
+
+   Ostali elementi isti kao D5.
+========================================= */
+
+.zona-6 {
+    position: absolute;
+    display: block;
+    pointer-events: auto;
+
+    left: 68mm;
+    top: 182mm;
+
+    width: 60mm;
+    height: 30mm;
+
+    border: 1px solid transparent;
+    border-radius: 5px;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* HOVER EFEKAT SAMO ZA D6 */
+
+.zona-6:hover,
+.zona-6:focus-visible {
+    background: rgba(218, 180, 105, 0.16);
+    border-color: rgba(218, 180, 105, 0.8);
+    box-shadow: 0 0 14px rgba(218, 180, 105, 0.35);
+    outline: none;
+}
+
+
+/* =========================================
    8. MOBILNI PRIKAZ NASLOVNE STRANE
 ========================================= */
+
 
 @media (max-width: 600px) {
 
