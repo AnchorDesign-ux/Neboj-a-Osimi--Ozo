@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="sr">
 <head>
@@ -18,14 +19,12 @@
 
     <main class="naslovna">
 
-        <!-- GLAVNA NASLOVNA SLIKA -->
         <img
             src="assets/Neboj%C5%A1a%20Ozimi%C4%87_%20Trag%20u%20vremenu.png"
             alt="Nebojša Ozimić Oza – Trag u vremenu"
             class="naslovna-slika"
         >
 
-        <!-- POSTOJEĆA NAVIGACIJA – D1 DO D4 -->
         <nav class="navigacija" aria-label="Glavna navigacija">
 
             <!-- D1 – OZA -->
@@ -42,44 +41,57 @@
                 aria-label="Miris bagrema"
             ></a>
 
-            <!-- D3 – PROZA I POEZIJA -->
+            <!-- D3 – KNJIŽEVNI OPUS -->
             <a
                 href="knjizevnost.html"
                 class="zona zona-3"
-                aria-label="Proza i poezija"
+                aria-label="Književni opus"
             ></a>
 
-            <!-- D4 – ISTORIJA I MUZEJSKI RAD -->
-            <a
-                href="istorija.html"
-                class="zona zona-4"
-                aria-label="Istorija i muzejski rad"
-            ></a>
+            <!-- D4 – ISTORIJSKA ISTRAŽIVANJA + IZBOR JEZIKA -->
+            <div class="zona-4-grupa">
+
+                <a
+                    href="istorijska-istrazivanja.html"
+                    class="zona zona-4"
+                    aria-label="Istorijska istraživanja"
+                ></a>
+
+                <div class="jezik-izbor" aria-label="Izbor jezika">
+                    <span class="jezik-naslov">JEZIK</span>
+                    <span class="jezik-opcija">SR</span>
+                    <span class="jezik-opcija">EN</span>
+                    <span class="jezik-opcija">DE</span>
+                    <span class="jezik-opcija">RU</span>
+                    <span class="jezik-opcija">HE</span>
+                </div>
+
+            </div>
 
         </nav>
 
-        <!-- D5 – NEZAVISNO DUGME -->
+        <!-- D5 – POSTOJEĆA ZONA -->
         <a
             href="https://anchordesign-ux.github.io/Neboj-a-Osimi--Ozo/knjizevnost.html"
             class="zona-5"
             aria-label="Književni opus"
         ></a>
 
-        <!-- D6 – ISTORIJSKA ISTRAŽIVANJA -->
+        <!-- D6 – POSTOJEĆA ZONA -->
         <a
             href="istorijska-istrazivanja.html"
             class="zona-6"
             aria-label="Istorijska istraživanja"
         ></a>
 
-        <!-- D7 – NOVA NEZAVISNA ZONA -->
+        <!-- D7 -->
         <a
             href="#"
             class="zona-7"
             aria-label="Zona D7"
         ></a>
 
-        <!-- D8 – NOVA NEZAVISNA ZONA -->
+        <!-- D8 -->
         <a
             href="#"
             class="zona-8"
@@ -88,7 +100,6 @@
 
     </main>
 
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
