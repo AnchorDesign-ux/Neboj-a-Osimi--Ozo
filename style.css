@@ -23,7 +23,6 @@ body {
 
 /* =========================================
    2. NASLOVNA STRANA
-   POSTOJEĆI KOD – NE MENJATI
 ========================================= */
 
 .naslovna {
@@ -44,7 +43,6 @@ body {
 
 /* =========================================
    3. GLAVNA NAVIGACIJA
-   POSTOJEĆI KOD – NE MENJATI
 ========================================= */
 
 .navigacija {
@@ -70,11 +68,7 @@ body {
 
 
 /* =========================================
-   4. POZICIJE POSTOJEĆA ČETIRI DUGMETA
-   POSTOJEĆI KOD – NE MENJATI
-========================================= */
-
-/* =========================================
+   4. POZICIJE ČETIRI GLAVNA DUGMETA
    NAVIGACIJA – MILIMETARSKE KOORDINATE
    Radna osnova: 1600 × 900 CSS px
 ========================================= */
@@ -107,9 +101,9 @@ body {
     height: 15.75mm;
 }
 
+
 /* =========================================
    5. HOVER EFEKAT GLAVNE NAVIGACIJE
-   POSTOJEĆI KOD – NE MENJATI
 ========================================= */
 
 .zona:hover,
@@ -123,14 +117,6 @@ body {
 
 /* =========================================
    6. D5 – NEZAVISNO DUGME
-   POSTOJEĆI KOD – NE MENJATI
-
-   X = 90 mm
-   Y = 150 mm
-   W = 50 mm
-   H = 10 mm
-
-   D5 nije unutar .navigacija.
 ========================================= */
 
 .zona-5 {
@@ -154,9 +140,7 @@ body {
 }
 
 
-/* =========================================
-   7. HOVER EFEKAT D5 DUGMETA
-========================================= */
+/* HOVER EFEKAT D5 */
 
 .zona-5:hover,
 .zona-5:focus-visible {
@@ -168,14 +152,7 @@ body {
 
 
 /* =========================================
-   D6 – POTPUNO NEZAVISNO DUGME
-
-   X = 68 mm
-   Y = 182 mm
-   W = 60 mm
-   H = 30 mm
-
-   Ostali elementi isti kao D5.
+   7. D6 – NEZAVISNO DUGME
 ========================================= */
 
 .zona-6 {
@@ -199,7 +176,7 @@ body {
 }
 
 
-/* HOVER EFEKAT SAMO ZA D6 */
+/* HOVER EFEKAT D6 */
 
 .zona-6:hover,
 .zona-6:focus-visible {
@@ -210,7 +187,9 @@ body {
 }
 
 
-/* ZONA D7 – IDENTIČNA D6, PROMENJENA X KOORDINATA */
+/* =========================================
+   8. D7 – NEZAVISNA ZONA
+========================================= */
 
 .zona-7 {
     position: absolute;
@@ -218,15 +197,22 @@ body {
     top: 182mm;
     width: 60mm;
     height: 30mm;
+
     display: block;
     pointer-events: auto;
+
     background: transparent;
     border: 1px solid transparent;
     border-radius: 5px;
-    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
-/* HOVER EFEKAT SAMO ZA D7 */
+
+/* HOVER EFEKAT D7 */
 
 .zona-7:hover,
 .zona-7:focus-visible {
@@ -237,7 +223,9 @@ body {
 }
 
 
-/* ZONA D8 – IDENTIČNA D6, PROMENJENA X KOORDINATA */
+/* =========================================
+   9. D8 – NEZAVISNA ZONA
+========================================= */
 
 .zona-8 {
     position: absolute;
@@ -245,15 +233,22 @@ body {
     top: 182mm;
     width: 60mm;
     height: 30mm;
+
     display: block;
     pointer-events: auto;
+
     background: transparent;
     border: 1px solid transparent;
     border-radius: 5px;
-    transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
-/* HOVER EFEKAT SAMO ZA D8 */
+
+/* HOVER EFEKAT D8 */
 
 .zona-8:hover,
 .zona-8:focus-visible {
@@ -269,6 +264,7 @@ body {
     position: absolute;
     inset: -8px;
     pointer-events: none;
+
     background: linear-gradient(
         to right,
         rgba(218, 180, 105, 0.35) 0%,
@@ -276,13 +272,15 @@ body {
         rgba(218, 180, 105, 0.10) 45%,
         rgba(218, 180, 105, 0) 57%
     );
+
     filter: blur(7px);
     z-index: -1;
 }
-/* =========================================
-   8. MOBILNI PRIKAZ NASLOVNE STRANE
-========================================= */
 
+
+/* =========================================
+   10. MOBILNI PRIKAZ NASLOVNE STRANE
+========================================= */
 
 @media (max-width: 600px) {
 
@@ -293,10 +291,9 @@ body {
 }
 
 
-/* =========================================
-   9. KNJIŽEVNI OPUS – OSNOVNI STIL
-   NOVI DODATAK
-========================================= */
+/* =====================================================================
+   11. KNJIŽEVNI OPUS – OSNOVNI STIL
+===================================================================== */
 
 .knjizevnost-page {
     background: #171513;
@@ -306,17 +303,19 @@ body {
 
 
 /* =========================================
-   10. KNJIŽEVNOST – ZAGLAVLJE I NAVIGACIJA
+   12. KNJIŽEVNOST – ZAGLAVLJE I NAVIGACIJA
 ========================================= */
 
 .knjizevnost-page .site-header {
     min-height: 75px;
     padding: 20px 6%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 20px;
+
     background: #211e1a;
     border-bottom: 1px solid #80683f;
 }
@@ -349,7 +348,7 @@ body {
 
 
 /* =========================================
-   11. KNJIŽEVNOST – UVODNI DEO
+   13. KNJIŽEVNOST – UVODNI DEO
 ========================================= */
 
 .knjizevnost-page .literary-hero {
@@ -387,7 +386,7 @@ body {
 
 
 /* =========================================
-   12. KNJIŽEVNOST – SADRŽAJNE CELINE
+   14. KNJIŽEVNOST – SADRŽAJNE CELINE
 ========================================= */
 
 .knjizevnost-page .literary-section {
@@ -424,7 +423,7 @@ body {
 
 
 /* =========================================
-   13. KNJIŽEVNOST – KNJIGE I KORICE
+   15. KNJIŽEVNOST – KNJIGE I KORICE
 ========================================= */
 
 .knjizevnost-page .book-grid {
@@ -479,7 +478,7 @@ body {
 
 
 /* =========================================
-   14. KNJIŽEVNOST – DRAMSKO STVARALAŠTVO
+   16. KNJIŽEVNOST – DRAMSKO STVARALAŠTVO
 ========================================= */
 
 .knjizevnost-page .drama-list {
@@ -502,7 +501,7 @@ body {
 
 
 /* =========================================
-   15. KNJIŽEVNOST – PODNOŽJE STRANICE
+   17. KNJIŽEVNOST – PODNOŽJE STRANICE
 ========================================= */
 
 .knjizevnost-page .site-footer {
@@ -528,7 +527,7 @@ body {
 
 
 /* =========================================
-   16. KNJIŽEVNOST – MOBILNI PRIKAZ
+   18. KNJIŽEVNOST – MOBILNI PRIKAZ
 ========================================= */
 
 @media (max-width: 700px) {
@@ -562,20 +561,11 @@ body {
 }
 
 
-
 /* =====================================================================
-   17. BIOGRAFIJA OZA
-   Posebna pravila za stranicu biografija.html
-
-   VAŽNO:
-   - Svi selektori su ograničeni na .biografija-page.
-   - Ova sekcija ne menja naslovnu stranu ni stranicu književnog opusa.
-   - Osnovna paleta: tamno braon, krem i prigušeno zlatna.
+   19. BIOGRAFIJA OZA
 ===================================================================== */
 
-/* ---------------------------------------------------------------------
-   17.1. OSNOVNI IZGLED STRANICE
---------------------------------------------------------------------- */
+/* OSNOVNI IZGLED STRANICE */
 
 .biografija-page {
     min-height: 100vh;
@@ -586,18 +576,18 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.2. ZAGLAVLJE I GLAVNA NAVIGACIJA
---------------------------------------------------------------------- */
+/* ZAGLAVLJE I GLAVNA NAVIGACIJA */
 
 .biografija-page .bio-header {
     width: 100%;
     padding: 18px 5%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 18px;
+
     background: #281b15;
     border-bottom: 1px solid rgba(218, 180, 105, 0.2);
 }
@@ -630,9 +620,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.3. CENTRALNI SADRŽAJ I UVODNI NASLOV
---------------------------------------------------------------------- */
+/* CENTRALNI SADRŽAJ I UVODNI NASLOV */
 
 .biografija-page .bio-main {
     width: min(1100px, 90%);
@@ -673,10 +661,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.4. PORTRET I POTPIS AUTORA
-   Fotografija ostaje bez filtera i dekorativnog okvira.
---------------------------------------------------------------------- */
+/* PORTRET I POTPIS AUTORA */
 
 .biografija-page .bio-profile {
     display: grid;
@@ -715,9 +700,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.5. TEKST OSNOVNE BIOGRAFIJE
---------------------------------------------------------------------- */
+/* TEKST OSNOVNE BIOGRAFIJE */
 
 .biografija-page .bio-profile-text h2 {
     margin-bottom: 24px;
@@ -734,9 +717,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.6. TEMATSKE CELINE BIOGRAFIJE
---------------------------------------------------------------------- */
+/* TEMATSKE CELINE BIOGRAFIJE */
 
 .biografija-page .bio-section {
     position: relative;
@@ -777,9 +758,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.7. LINK KA STRANICI KNJIŽEVNOG OPUSA
---------------------------------------------------------------------- */
+/* LINK KA STRANICI KNJIŽEVNOG OPUSA */
 
 .biografija-page .bio-link {
     display: inline-flex;
@@ -801,9 +780,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.8. PODNOŽJE STRANICE
---------------------------------------------------------------------- */
+/* PODNOŽJE STRANICE */
 
 .biografija-page .bio-footer {
     margin-top: 65px;
@@ -834,9 +811,7 @@ body {
 }
 
 
-/* ---------------------------------------------------------------------
-   17.9. PRILAGOĐAVANJE MOBILNIM EKRANIMA
---------------------------------------------------------------------- */
+/* MOBILNI PRIKAZ BIOGRAFIJE */
 
 @media (max-width: 750px) {
 
@@ -877,11 +852,9 @@ body {
 
 }
 
+
 /* =====================================================================
-   18. ISTORIJSKA ISTRAŽIVANJA
-   Nova stranica: istorijska-istrazivanja.html
-   Svi selektori su ograničeni na .istorija-page.
-   Postojeći stilovi naslovne strane, književnosti i biografije ostaju netaknuti.
+   20. ISTORIJSKA ISTRAŽIVANJA
 ===================================================================== */
 
 .istorija-page {
@@ -896,14 +869,19 @@ body {
     color: #daba78;
 }
 
+
+/* ZAGLAVLJE */
+
 .istorija-page .history-header {
     width: 100%;
     padding: 18px 5%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 18px;
+
     background: #281b15;
     border-bottom: 1px solid rgba(218, 180, 105, 0.2);
 }
@@ -935,13 +913,18 @@ body {
     color: #daba78;
 }
 
+
+/* UVODNI DEO */
+
 .istorija-page .history-hero {
     position: relative;
     padding: 100px 20px 85px;
     text-align: center;
+
     background:
         linear-gradient(rgba(24, 18, 14, .78), rgba(24, 18, 14, .94)),
         radial-gradient(ellipse at 50% 0%, #59432c 0%, #211712 72%);
+
     border-bottom: 1px solid rgba(218, 180, 105, .18);
 }
 
@@ -975,6 +958,9 @@ body {
     background: #c9a76a;
 }
 
+
+/* GLAVNI SADRŽAJ */
+
 .istorija-page .history-main {
     width: min(1160px, 90%);
     margin: 0 auto;
@@ -1003,6 +989,9 @@ body {
     line-height: 1.9;
 }
 
+
+/* TEMATSKE CELINE */
+
 .istorija-page .history-section {
     padding: 58px 6%;
     margin-bottom: 22px;
@@ -1029,6 +1018,9 @@ body {
     font-size: 21px;
     font-weight: normal;
 }
+
+
+/* ISTORIJSKE ČINJENICE */
 
 .istorija-page .history-facts {
     display: grid;
@@ -1058,6 +1050,9 @@ body {
     line-height: 1.5;
 }
 
+
+/* NAPOMENA */
+
 .istorija-page .history-note {
     padding: 18px 22px;
     margin: 25px 0;
@@ -1067,6 +1062,9 @@ body {
     font-size: 14px;
     line-height: 1.8;
 }
+
+
+/* LINKOVI */
 
 .istorija-page .history-link {
     display: inline-block;
@@ -1081,6 +1079,9 @@ body {
     color: #f0d8a8;
     border-color: #f0d8a8;
 }
+
+
+/* PUBLIKACIJE */
 
 .istorija-page .history-publications {
     display: grid;
@@ -1108,6 +1109,9 @@ body {
     line-height: 1.7;
 }
 
+
+/* SPISAK IZVORA */
+
 .istorija-page .history-source-list {
     padding-left: 22px;
     margin: 20px 0 0;
@@ -1118,6 +1122,9 @@ body {
     color: #d4c5b1;
     line-height: 1.7;
 }
+
+
+/* PODNOŽJE */
 
 .istorija-page .history-footer {
     margin-top: 65px;
@@ -1143,7 +1150,11 @@ body {
     color: #e8d2a5;
 }
 
+
+/* MOBILNI PRIKAZ ISTORIJSKIH ISTRAŽIVANJA */
+
 @media (max-width: 750px) {
+
     .istorija-page .history-header {
         justify-content: center;
         text-align: center;
@@ -1166,4 +1177,129 @@ body {
     .istorija-page .history-publications {
         grid-template-columns: 1fr;
     }
+
+}
+
+
+/* =====================================================================
+   21. POČETNA STRANA – IZBOR JEZIKA
+   Vizuelni dodatak uz D4.
+   Ne menja položaje postojećih zona.
+===================================================================== */
+
+.zona-4-grupa {
+    position: absolute;
+
+    left: 221mm;
+    top: 34.12mm;
+
+    width: 65mm;
+    height: 15.75mm;
+
+    pointer-events: auto;
+}
+
+.zona-4-grupa .zona-4 {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 65mm;
+    height: 15.75mm;
+}
+
+
+/* MENI ZA IZBOR JEZIKA */
+
+.jezik-izbor {
+    position: absolute;
+
+    top: 17mm;
+    left: 0;
+
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-width: 65mm;
+    padding: 10px 12px;
+
+    color: #e8dfd0;
+    background: rgba(33, 30, 26, 0.97);
+
+    border: 1px solid rgba(185, 154, 100, 0.65);
+    border-radius: 5px;
+
+    line-height: 1;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-5px);
+
+    transition:
+        opacity 0.25s ease,
+        visibility 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* OTVARANJE MENIJA */
+
+.zona-4-grupa:hover .jezik-izbor,
+.zona-4-grupa:focus-within .jezik-izbor {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+
+/* NATPIS JEZIK */
+
+.jezik-naslov {
+    color: #b99a64;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-right: 3px;
+}
+
+
+/* OZNAKE JEZIKA */
+
+.jezik-opcija {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 25px;
+    height: 25px;
+    padding: 0 5px;
+
+    color: #d8c7ae;
+
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+
+    border: 1px solid transparent;
+    border-radius: 3px;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+/* HOVER EFEKAT JEZIKA */
+
+.jezik-opcija:hover {
+    color: #e0c18b;
+    background: rgba(218, 180, 105, 0.12);
+    border-color: rgba(185, 154, 100, 0.5);
 }
